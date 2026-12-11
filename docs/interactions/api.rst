@@ -1,4 +1,4 @@
-.. currentmodule:: discord
+.. currentmodule:: sekai_py
 
 Interactions API Reference
 ============================
@@ -233,81 +233,81 @@ CheckboxGroupComponent
 AppCommand
 ~~~~~~~~~~~
 
-.. attributetable:: discord.app_commands.AppCommand
+.. attributetable:: sekai_py.app_commands.AppCommand
 
-.. autoclass:: discord.app_commands.AppCommand()
+.. autoclass:: sekai_py.app_commands.AppCommand()
     :members:
 
 AppCommandGroup
 ~~~~~~~~~~~~~~~~
 
-.. attributetable:: discord.app_commands.AppCommandGroup
+.. attributetable:: sekai_py.app_commands.AppCommandGroup
 
-.. autoclass:: discord.app_commands.AppCommandGroup()
+.. autoclass:: sekai_py.app_commands.AppCommandGroup()
     :members:
 
 AppCommandChannel
 ~~~~~~~~~~~~~~~~~~
 
-.. attributetable:: discord.app_commands.AppCommandChannel
+.. attributetable:: sekai_py.app_commands.AppCommandChannel
 
-.. autoclass:: discord.app_commands.AppCommandChannel()
+.. autoclass:: sekai_py.app_commands.AppCommandChannel()
     :members:
 
 AppCommandThread
 ~~~~~~~~~~~~~~~~~
 
-.. attributetable:: discord.app_commands.AppCommandThread
+.. attributetable:: sekai_py.app_commands.AppCommandThread
 
-.. autoclass:: discord.app_commands.AppCommandThread()
+.. autoclass:: sekai_py.app_commands.AppCommandThread()
     :members:
 
 AppCommandPermissions
 ~~~~~~~~~~~~~~~~~~~~~~
 
-.. attributetable:: discord.app_commands.AppCommandPermissions
+.. attributetable:: sekai_py.app_commands.AppCommandPermissions
 
-.. autoclass:: discord.app_commands.AppCommandPermissions()
+.. autoclass:: sekai_py.app_commands.AppCommandPermissions()
     :members:
 
 AppCommandContext
 ~~~~~~~~~~~~~~~~~
 
-.. attributetable:: discord.app_commands.AppCommandContext
+.. attributetable:: sekai_py.app_commands.AppCommandContext
 
-.. autoclass:: discord.app_commands.AppCommandContext
+.. autoclass:: sekai_py.app_commands.AppCommandContext
     :members:
 
 AppInstallationType
 ~~~~~~~~~~~~~~~~~~~~
 
-.. attributetable:: discord.app_commands.AppInstallationType
+.. attributetable:: sekai_py.app_commands.AppInstallationType
 
-.. autoclass:: discord.app_commands.AppInstallationType
+.. autoclass:: sekai_py.app_commands.AppInstallationType
     :members:
 
 GuildAppCommandPermissions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. attributetable:: discord.app_commands.GuildAppCommandPermissions
+.. attributetable:: sekai_py.app_commands.GuildAppCommandPermissions
 
-.. autoclass:: discord.app_commands.GuildAppCommandPermissions()
+.. autoclass:: sekai_py.app_commands.GuildAppCommandPermissions()
     :members:
 
 Argument
 ~~~~~~~~~~
 
-.. attributetable:: discord.app_commands.Argument
+.. attributetable:: sekai_py.app_commands.Argument
 
-.. autoclass:: discord.app_commands.Argument()
+.. autoclass:: sekai_py.app_commands.Argument()
     :members:
 
 AllChannels
 ~~~~~~~~~~~~
 
-.. attributetable:: discord.app_commands.AllChannels
+.. attributetable:: sekai_py.app_commands.AllChannels
 
-.. autoclass:: discord.app_commands.AllChannels()
+.. autoclass:: sekai_py.app_commands.AllChannels()
     :members:
 
 Data Classes
@@ -334,9 +334,9 @@ SelectDefaultValue
 Choice
 ~~~~~~~
 
-.. attributetable:: discord.app_commands.Choice
+.. attributetable:: sekai_py.app_commands.Choice
 
-.. autoclass:: discord.app_commands.Choice
+.. autoclass:: sekai_py.app_commands.Choice
     :members:
 
 
@@ -707,33 +707,33 @@ Enumerations
 Bot UI Kit
 -------------
 
-The library has helpers to aid in creating component-based UIs. These are all in the ``discord.ui`` package.
+The library has helpers to aid in creating component-based UIs. These are all in the ``sekai_py.ui`` package.
 
 
 View
 ~~~~~~~
 
-.. attributetable:: discord.ui.View
+.. attributetable:: sekai_py.ui.View
 
-.. autoclass:: discord.ui.View
+.. autoclass:: sekai_py.ui.View
     :members:
     :inherited-members:
 
 LayoutView
 ~~~~~~~~~~
 
-.. attributetable:: discord.ui.LayoutView
+.. attributetable:: sekai_py.ui.LayoutView
 
-.. autoclass:: discord.ui.LayoutView
+.. autoclass:: sekai_py.ui.LayoutView
     :members:
     :inherited-members:
 
 Modal
 ~~~~~~
 
-.. attributetable:: discord.ui.Modal
+.. attributetable:: sekai_py.ui.Modal
 
-.. autoclass:: discord.ui.Modal
+.. autoclass:: sekai_py.ui.Modal
     :members:
     :inherited-members:
     :exclude-members: from_message
@@ -741,30 +741,30 @@ Modal
 Item
 ~~~~~~~
 
-.. attributetable:: discord.ui.Item
+.. attributetable:: sekai_py.ui.Item
 
-.. autoclass:: discord.ui.Item
+.. autoclass:: sekai_py.ui.Item
     :members:
 
 DynamicItem
 ~~~~~~~~~~~~
 
-.. attributetable:: discord.ui.DynamicItem
+.. attributetable:: sekai_py.ui.DynamicItem
 
-.. autoclass:: discord.ui.DynamicItem
+.. autoclass:: sekai_py.ui.DynamicItem
     :members:
     :inherited-members:
 
 Button
 ~~~~~~~
 
-.. attributetable:: discord.ui.Button
+.. attributetable:: sekai_py.ui.Button
 
-.. autoclass:: discord.ui.Button
+.. autoclass:: sekai_py.ui.Button
     :members:
     :inherited-members:
 
-.. autofunction:: discord.ui.button
+.. autofunction:: sekai_py.ui.button
     :decorator:
 
 Select Menus
@@ -775,60 +775,60 @@ The library provides classes to help create the different types of select menus.
 Select
 +++++++
 
-.. attributetable:: discord.ui.Select
+.. attributetable:: sekai_py.ui.Select
 
-.. autoclass:: discord.ui.Select
+.. autoclass:: sekai_py.ui.Select
     :members:
     :inherited-members:
 
 ChannelSelect
 ++++++++++++++
 
-.. attributetable:: discord.ui.ChannelSelect
+.. attributetable:: sekai_py.ui.ChannelSelect
 
-.. autoclass:: discord.ui.ChannelSelect
+.. autoclass:: sekai_py.ui.ChannelSelect
     :members:
     :inherited-members:
 
 RoleSelect
 ++++++++++
 
-.. attributetable:: discord.ui.RoleSelect
+.. attributetable:: sekai_py.ui.RoleSelect
 
-.. autoclass:: discord.ui.RoleSelect
+.. autoclass:: sekai_py.ui.RoleSelect
     :members:
     :inherited-members:
 
 MentionableSelect
 ++++++++++++++++++
 
-.. attributetable:: discord.ui.MentionableSelect
+.. attributetable:: sekai_py.ui.MentionableSelect
 
-.. autoclass:: discord.ui.MentionableSelect
+.. autoclass:: sekai_py.ui.MentionableSelect
     :members:
     :inherited-members:
 
 UserSelect
 +++++++++++
 
-.. attributetable:: discord.ui.UserSelect
+.. attributetable:: sekai_py.ui.UserSelect
 
-.. autoclass:: discord.ui.UserSelect
+.. autoclass:: sekai_py.ui.UserSelect
     :members:
     :inherited-members:
 
 select
 +++++++
-.. autofunction:: discord.ui.select
+.. autofunction:: sekai_py.ui.select
     :decorator:
 
 
 TextInput
 ~~~~~~~~~~~
 
-.. attributetable:: discord.ui.TextInput
+.. attributetable:: sekai_py.ui.TextInput
 
-.. autoclass:: discord.ui.TextInput
+.. autoclass:: sekai_py.ui.TextInput
     :members:
     :inherited-members:
     :exclude-members: callback, interaction_check
@@ -837,9 +837,9 @@ TextInput
 Container
 ~~~~~~~~~
 
-.. attributetable:: discord.ui.Container
+.. attributetable:: sekai_py.ui.Container
 
-.. autoclass:: discord.ui.Container
+.. autoclass:: sekai_py.ui.Container
     :members:
     :inherited-members:
     :exclude-members: callback
@@ -848,9 +848,9 @@ Container
 File
 ~~~~
 
-.. attributetable:: discord.ui.File
+.. attributetable:: sekai_py.ui.File
 
-.. autoclass:: discord.ui.File
+.. autoclass:: sekai_py.ui.File
     :members:
     :inherited-members:
     :exclude-members: callback, interaction_check
@@ -858,9 +858,9 @@ File
 Label
 ~~~~~~
 
-.. attributetable:: discord.ui.Label
+.. attributetable:: sekai_py.ui.Label
 
-.. autoclass:: discord.ui.Label
+.. autoclass:: sekai_py.ui.Label
     :members:
     :inherited-members:
     :exclude-members: callback, interaction_check
@@ -869,9 +869,9 @@ Label
 MediaGallery
 ~~~~~~~~~~~~
 
-.. attributetable:: discord.ui.MediaGallery
+.. attributetable:: sekai_py.ui.MediaGallery
 
-.. autoclass:: discord.ui.MediaGallery
+.. autoclass:: sekai_py.ui.MediaGallery
     :members:
     :inherited-members:
     :exclude-members: callback, interaction_check
@@ -880,9 +880,9 @@ MediaGallery
 Section
 ~~~~~~~
 
-.. attributetable:: discord.ui.Section
+.. attributetable:: sekai_py.ui.Section
 
-.. autoclass:: discord.ui.Section
+.. autoclass:: sekai_py.ui.Section
     :members:
     :inherited-members:
     :exclude-members: callback
@@ -891,9 +891,9 @@ Section
 Separator
 ~~~~~~~~~
 
-.. attributetable:: discord.ui.Separator
+.. attributetable:: sekai_py.ui.Separator
 
-.. autoclass:: discord.ui.Separator
+.. autoclass:: sekai_py.ui.Separator
     :members:
     :inherited-members:
     :exclude-members: callback, interaction_check
@@ -902,9 +902,9 @@ Separator
 TextDisplay
 ~~~~~~~~~~~
 
-.. attributetable:: discord.ui.TextDisplay
+.. attributetable:: sekai_py.ui.TextDisplay
 
-.. autoclass:: discord.ui.TextDisplay
+.. autoclass:: sekai_py.ui.TextDisplay
     :members:
     :inherited-members:
     :exclude-members: callback, interaction_check
@@ -913,9 +913,9 @@ TextDisplay
 Thumbnail
 ~~~~~~~~~
 
-.. attributetable:: discord.ui.Thumbnail
+.. attributetable:: sekai_py.ui.Thumbnail
 
-.. autoclass:: discord.ui.Thumbnail
+.. autoclass:: sekai_py.ui.Thumbnail
     :members:
     :inherited-members:
     :exclude-members: callback, interaction_check
@@ -924,9 +924,9 @@ Thumbnail
 ActionRow
 ~~~~~~~~~
 
-.. attributetable:: discord.ui.ActionRow
+.. attributetable:: sekai_py.ui.ActionRow
 
-.. autoclass:: discord.ui.ActionRow
+.. autoclass:: sekai_py.ui.ActionRow
     :members:
     :inherited-members:
     :exclude-members: callback
@@ -935,9 +935,9 @@ ActionRow
 FileUpload
 ~~~~~~~~~~~
 
-.. attributetable:: discord.ui.FileUpload
+.. attributetable:: sekai_py.ui.FileUpload
 
-.. autoclass:: discord.ui.FileUpload
+.. autoclass:: sekai_py.ui.FileUpload
     :members:
     :inherited-members:
     :exclude-members: callback, interaction_check
@@ -945,9 +945,9 @@ FileUpload
 RadioGroup
 ~~~~~~~~~~~
 
-.. attributetable:: discord.ui.RadioGroup
+.. attributetable:: sekai_py.ui.RadioGroup
 
-.. autoclass:: discord.ui.RadioGroup
+.. autoclass:: sekai_py.ui.RadioGroup
     :members:
     :inherited-members:
     :exclude-members: callback, interaction_check
@@ -956,9 +956,9 @@ RadioGroup
 Checkbox
 ~~~~~~~~~
 
-.. attributetable:: discord.ui.Checkbox
+.. attributetable:: sekai_py.ui.Checkbox
 
-.. autoclass:: discord.ui.Checkbox
+.. autoclass:: sekai_py.ui.Checkbox
     :members:
     :inherited-members:
     :exclude-members: callback, interaction_check
@@ -967,9 +967,9 @@ Checkbox
 CheckboxGroup
 ~~~~~~~~~~~~~~
 
-.. attributetable:: discord.ui.CheckboxGroup
+.. attributetable:: sekai_py.ui.CheckboxGroup
 
-.. autoclass:: discord.ui.CheckboxGroup
+.. autoclass:: sekai_py.ui.CheckboxGroup
     :members:
     :inherited-members:
     :exclude-members: callback, interaction_check
@@ -980,14 +980,14 @@ CheckboxGroup
 Application Commands
 ----------------------
 
-The library has helpers to aid in creation of application commands. These are all in the ``discord.app_commands`` package.
+The library has helpers to aid in creation of application commands. These are all in the ``sekai_py.app_commands`` package.
 
 CommandTree
 ~~~~~~~~~~~~
 
-.. attributetable:: discord.app_commands.CommandTree
+.. attributetable:: sekai_py.app_commands.CommandTree
 
-.. autoclass:: discord.app_commands.CommandTree
+.. autoclass:: sekai_py.app_commands.CommandTree
     :members:
     :exclude-members: error, command, context_menu
 
@@ -1006,9 +1006,9 @@ Commands
 Command
 ++++++++
 
-.. attributetable:: discord.app_commands.Command
+.. attributetable:: sekai_py.app_commands.Command
 
-.. autoclass:: discord.app_commands.Command
+.. autoclass:: sekai_py.app_commands.Command
     :members:
     :exclude-members: error, autocomplete
 
@@ -1021,17 +1021,17 @@ Command
 Parameter
 ++++++++++
 
-.. attributetable:: discord.app_commands.Parameter
+.. attributetable:: sekai_py.app_commands.Parameter
 
-.. autoclass:: discord.app_commands.Parameter()
+.. autoclass:: sekai_py.app_commands.Parameter()
     :members:
 
 ContextMenu
 ++++++++++++
 
-.. attributetable:: discord.app_commands.ContextMenu
+.. attributetable:: sekai_py.app_commands.ContextMenu
 
-.. autoclass:: discord.app_commands.ContextMenu
+.. autoclass:: sekai_py.app_commands.ContextMenu
     :members:
     :exclude-members: error
 
@@ -1041,9 +1041,9 @@ ContextMenu
 Group
 ++++++
 
-.. attributetable:: discord.app_commands.Group
+.. attributetable:: sekai_py.app_commands.Group
 
-.. autoclass:: discord.app_commands.Group
+.. autoclass:: sekai_py.app_commands.Group
     :members:
     :exclude-members: error, command
 
@@ -1056,90 +1056,90 @@ Group
 Decorators
 ~~~~~~~~~~~
 
-.. autofunction:: discord.app_commands.command
+.. autofunction:: sekai_py.app_commands.command
     :decorator:
 
-.. autofunction:: discord.app_commands.context_menu
+.. autofunction:: sekai_py.app_commands.context_menu
     :decorator:
 
-.. autofunction:: discord.app_commands.describe
+.. autofunction:: sekai_py.app_commands.describe
     :decorator:
 
-.. autofunction:: discord.app_commands.rename
+.. autofunction:: sekai_py.app_commands.rename
     :decorator:
 
-.. autofunction:: discord.app_commands.choices
+.. autofunction:: sekai_py.app_commands.choices
     :decorator:
 
-.. autofunction:: discord.app_commands.autocomplete
+.. autofunction:: sekai_py.app_commands.autocomplete
     :decorator:
 
-.. autofunction:: discord.app_commands.guilds
+.. autofunction:: sekai_py.app_commands.guilds
     :decorator:
 
-.. autofunction:: discord.app_commands.guild_only
+.. autofunction:: sekai_py.app_commands.guild_only
     :decorator:
 
-.. autofunction:: discord.app_commands.dm_only
+.. autofunction:: sekai_py.app_commands.dm_only
     :decorator:
 
-.. autofunction:: discord.app_commands.private_channel_only
+.. autofunction:: sekai_py.app_commands.private_channel_only
     :decorator:
 
-.. autofunction:: discord.app_commands.allowed_contexts
+.. autofunction:: sekai_py.app_commands.allowed_contexts
     :decorator:
 
-.. autofunction:: discord.app_commands.user_install
+.. autofunction:: sekai_py.app_commands.user_install
     :decorator:
 
-.. autofunction:: discord.app_commands.guild_install
+.. autofunction:: sekai_py.app_commands.guild_install
     :decorator:
 
-.. autofunction:: discord.app_commands.allowed_installs
+.. autofunction:: sekai_py.app_commands.allowed_installs
     :decorator:
 
-.. autofunction:: discord.app_commands.default_permissions
+.. autofunction:: sekai_py.app_commands.default_permissions
     :decorator:
 
 Checks
 ~~~~~~~
 
-.. autofunction:: discord.app_commands.check
+.. autofunction:: sekai_py.app_commands.check
     :decorator:
 
-.. autofunction:: discord.app_commands.checks.has_role
+.. autofunction:: sekai_py.app_commands.checks.has_role
     :decorator:
 
-.. autofunction:: discord.app_commands.checks.has_any_role
+.. autofunction:: sekai_py.app_commands.checks.has_any_role
     :decorator:
 
-.. autofunction:: discord.app_commands.checks.has_permissions
+.. autofunction:: sekai_py.app_commands.checks.has_permissions
     :decorator:
 
-.. autofunction:: discord.app_commands.checks.bot_has_permissions
+.. autofunction:: sekai_py.app_commands.checks.bot_has_permissions
     :decorator:
 
-.. autofunction:: discord.app_commands.checks.cooldown
+.. autofunction:: sekai_py.app_commands.checks.cooldown
     :decorator:
 
-.. autofunction:: discord.app_commands.checks.dynamic_cooldown
+.. autofunction:: sekai_py.app_commands.checks.dynamic_cooldown
     :decorator:
 
 Cooldown
 ~~~~~~~~~
 
-.. attributetable:: discord.app_commands.Cooldown
+.. attributetable:: sekai_py.app_commands.Cooldown
 
-.. autoclass:: discord.app_commands.Cooldown
+.. autoclass:: sekai_py.app_commands.Cooldown
     :members:
 
 
 Namespace
 ~~~~~~~~~~
 
-.. attributetable:: discord.app_commands.Namespace
+.. attributetable:: sekai_py.app_commands.Namespace
 
-.. autoclass:: discord.app_commands.Namespace()
+.. autoclass:: sekai_py.app_commands.Namespace()
     :members:
 
 Transformers
@@ -1148,33 +1148,33 @@ Transformers
 Transformer
 ++++++++++++
 
-.. attributetable:: discord.app_commands.Transformer
+.. attributetable:: sekai_py.app_commands.Transformer
 
-.. autoclass:: discord.app_commands.Transformer
+.. autoclass:: sekai_py.app_commands.Transformer
     :members:
 
 Transform
 ++++++++++
 
-.. attributetable:: discord.app_commands.Transform
+.. attributetable:: sekai_py.app_commands.Transform
 
-.. autoclass:: discord.app_commands.Transform
+.. autoclass:: sekai_py.app_commands.Transform
     :members:
 
 Range
 ++++++
 
-.. attributetable:: discord.app_commands.Range
+.. attributetable:: sekai_py.app_commands.Range
 
-.. autoclass:: discord.app_commands.Range
+.. autoclass:: sekai_py.app_commands.Range
     :members:
 
 Timestamp
 ++++++++++
 
-.. attributetable:: discord.app_commands.Timestamp
+.. attributetable:: sekai_py.app_commands.Timestamp
 
-.. autoclass:: discord.app_commands.Timestamp
+.. autoclass:: sekai_py.app_commands.Timestamp
     :members:
 
 Translations
@@ -1183,32 +1183,32 @@ Translations
 Translator
 +++++++++++
 
-.. attributetable:: discord.app_commands.Translator
+.. attributetable:: sekai_py.app_commands.Translator
 
-.. autoclass:: discord.app_commands.Translator
+.. autoclass:: sekai_py.app_commands.Translator
     :members:
 
 locale_str
 +++++++++++
 
-.. attributetable:: discord.app_commands.locale_str
+.. attributetable:: sekai_py.app_commands.locale_str
 
-.. autoclass:: discord.app_commands.locale_str
+.. autoclass:: sekai_py.app_commands.locale_str
     :members:
 
 TranslationContext
 +++++++++++++++++++
 
-.. attributetable:: discord.app_commands.TranslationContext
+.. attributetable:: sekai_py.app_commands.TranslationContext
 
-.. autoclass:: discord.app_commands.TranslationContext
+.. autoclass:: sekai_py.app_commands.TranslationContext
     :members:
 
 TranslationContextLocation
 +++++++++++++++++++++++++++
 
 .. class:: TranslationContextLocation
-    :module: discord.app_commands
+    :module: sekai_py.app_commands
 
     An enum representing the location context that the translation occurs in when requested for translation.
 
@@ -1244,52 +1244,52 @@ TranslationContextLocation
 Exceptions
 ~~~~~~~~~~~
 
-.. autoexception:: discord.app_commands.AppCommandError
+.. autoexception:: sekai_py.app_commands.AppCommandError
     :members:
 
-.. autoexception:: discord.app_commands.CommandInvokeError
+.. autoexception:: sekai_py.app_commands.CommandInvokeError
     :members:
 
-.. autoexception:: discord.app_commands.TransformerError
+.. autoexception:: sekai_py.app_commands.TransformerError
     :members:
 
-.. autoexception:: discord.app_commands.TranslationError
+.. autoexception:: sekai_py.app_commands.TranslationError
     :members:
 
-.. autoexception:: discord.app_commands.CheckFailure
+.. autoexception:: sekai_py.app_commands.CheckFailure
     :members:
 
-.. autoexception:: discord.app_commands.NoPrivateMessage
+.. autoexception:: sekai_py.app_commands.NoPrivateMessage
     :members:
 
-.. autoexception:: discord.app_commands.MissingRole
+.. autoexception:: sekai_py.app_commands.MissingRole
     :members:
 
-.. autoexception:: discord.app_commands.MissingAnyRole
+.. autoexception:: sekai_py.app_commands.MissingAnyRole
     :members:
 
-.. autoexception:: discord.app_commands.MissingPermissions
+.. autoexception:: sekai_py.app_commands.MissingPermissions
     :members:
 
-.. autoexception:: discord.app_commands.BotMissingPermissions
+.. autoexception:: sekai_py.app_commands.BotMissingPermissions
     :members:
 
-.. autoexception:: discord.app_commands.CommandOnCooldown
+.. autoexception:: sekai_py.app_commands.CommandOnCooldown
     :members:
 
-.. autoexception:: discord.app_commands.CommandLimitReached
+.. autoexception:: sekai_py.app_commands.CommandLimitReached
     :members:
 
-.. autoexception:: discord.app_commands.CommandAlreadyRegistered
+.. autoexception:: sekai_py.app_commands.CommandAlreadyRegistered
     :members:
 
-.. autoexception:: discord.app_commands.CommandSignatureMismatch
+.. autoexception:: sekai_py.app_commands.CommandSignatureMismatch
     :members:
 
-.. autoexception:: discord.app_commands.CommandNotFound
+.. autoexception:: sekai_py.app_commands.CommandNotFound
     :members:
 
-.. autoexception:: discord.app_commands.CommandSyncFailure
+.. autoexception:: sekai_py.app_commands.CommandSyncFailure
     :members:
 
 Exception Hierarchy
@@ -1297,23 +1297,23 @@ Exception Hierarchy
 
 .. exception_hierarchy::
 
-    - :exc:`~discord.DiscordException`
-        - :exc:`~discord.app_commands.AppCommandError`
-            - :exc:`~discord.app_commands.CommandInvokeError`
-            - :exc:`~discord.app_commands.TransformerError`
-            - :exc:`~discord.app_commands.TranslationError`
-            - :exc:`~discord.app_commands.CheckFailure`
-                - :exc:`~discord.app_commands.NoPrivateMessage`
-                - :exc:`~discord.app_commands.MissingRole`
-                - :exc:`~discord.app_commands.MissingAnyRole`
-                - :exc:`~discord.app_commands.MissingPermissions`
-                - :exc:`~discord.app_commands.BotMissingPermissions`
-                - :exc:`~discord.app_commands.CommandOnCooldown`
-            - :exc:`~discord.app_commands.CommandLimitReached`
-            - :exc:`~discord.app_commands.CommandAlreadyRegistered`
-            - :exc:`~discord.app_commands.CommandSignatureMismatch`
-            - :exc:`~discord.app_commands.CommandNotFound`
-            - :exc:`~discord.MissingApplicationID`
-            - :exc:`~discord.app_commands.CommandSyncFailure`
-        - :exc:`~discord.HTTPException`
-            - :exc:`~discord.app_commands.CommandSyncFailure`
+    - :exc:`~sekai_py.DiscordException`
+        - :exc:`~sekai_py.app_commands.AppCommandError`
+            - :exc:`~sekai_py.app_commands.CommandInvokeError`
+            - :exc:`~sekai_py.app_commands.TransformerError`
+            - :exc:`~sekai_py.app_commands.TranslationError`
+            - :exc:`~sekai_py.app_commands.CheckFailure`
+                - :exc:`~sekai_py.app_commands.NoPrivateMessage`
+                - :exc:`~sekai_py.app_commands.MissingRole`
+                - :exc:`~sekai_py.app_commands.MissingAnyRole`
+                - :exc:`~sekai_py.app_commands.MissingPermissions`
+                - :exc:`~sekai_py.app_commands.BotMissingPermissions`
+                - :exc:`~sekai_py.app_commands.CommandOnCooldown`
+            - :exc:`~sekai_py.app_commands.CommandLimitReached`
+            - :exc:`~sekai_py.app_commands.CommandAlreadyRegistered`
+            - :exc:`~sekai_py.app_commands.CommandSignatureMismatch`
+            - :exc:`~sekai_py.app_commands.CommandNotFound`
+            - :exc:`~sekai_py.MissingApplicationID`
+            - :exc:`~sekai_py.app_commands.CommandSyncFailure`
+        - :exc:`~sekai_py.HTTPException`
+            - :exc:`~sekai_py.app_commands.CommandSyncFailure`

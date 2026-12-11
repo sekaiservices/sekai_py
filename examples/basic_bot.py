@@ -1,15 +1,15 @@
 # This example requires the 'members' and 'message_content' privileged intents to function.
 
-import discord
-from discord.ext import commands
+import sekai_py
+from sekai_py.ext import commands
 import random
 
-description = """An example bot to showcase the discord.ext.commands extension
+description = """An example bot to showcase the sekai_py.ext.commands extension
 module.
 
 There are a number of utility commands being showcased here."""
 
-intents = discord.Intents.default()
+intents = sekai_py.Intents.default()
 intents.members = True
 intents.message_content = True
 
@@ -58,13 +58,13 @@ async def repeat(ctx, times: int, content='repeating...'):
 
 
 @bot.command()
-async def joined(ctx, member: discord.Member):
+async def joined(ctx, member: sekai_py.Member):
     """Says when a member joined."""
     # Joined at can be None in very bizarre cases so just handle that as well
     if member.joined_at is None:
         await ctx.send(f'{member} has no join date.')
     else:
-        await ctx.send(f'{member} joined {discord.utils.format_dt(member.joined_at)}')
+        await ctx.send(f'{member} joined {sekai_py.utils.format_dt(member.joined_at)}')
 
 
 @bot.group()

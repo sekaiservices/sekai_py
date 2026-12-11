@@ -1,4 +1,4 @@
-.. currentmodule:: discord
+.. currentmodule:: sekai_py
 
 .. _migrating_2_0:
 
@@ -80,7 +80,7 @@ Quick example:
 
 .. code-block:: python
 
-    client = discord.Client()
+    client = sekai_py.Client()
 
     async def main():
         # do other async things
@@ -93,7 +93,7 @@ Quick example:
     asyncio.run(main())
 
 A new :meth:`~Client.setup_hook` method has also been added to the :class:`Client` class.
-This method is called after login but before connecting to the discord gateway.
+This method is called after login but before connecting to the sekai_py gateway.
 
 It is intended to be used to setup various bot features in an asynchronous context.
 
@@ -103,7 +103,7 @@ Quick example:
 
 .. code-block:: python
 
-    class MyClient(discord.Client):
+    class MyClient(sekai_py.Client):
         async def setup_hook(self):
             print('This is asynchronous!')
 
@@ -125,17 +125,17 @@ For example:
 .. code-block:: python3
 
     # before
-    client = discord.Client()
+    client = sekai_py.Client()
 
     # after
-    intents = discord.Intents.default()
-    client = discord.Client(intents=intents)
+    intents = sekai_py.Intents.default()
+    client = sekai_py.Client(intents=intents)
 
 This change applies to **all** subclasses of :class:`Client`.
 
 - :class:`AutoShardedClient`
-- :class:`~discord.ext.commands.Bot`
-- :class:`~discord.ext.commands.AutoShardedBot`
+- :class:`~sekai_py.ext.commands.Bot`
+- :class:`~sekai_py.ext.commands.AutoShardedBot`
 
 
 Abstract Base Classes Changes
@@ -192,7 +192,7 @@ Quick example:
 
     # after
     # The new helper function can be used here:
-    week_ago = discord.utils.utcnow() - datetime.timedelta(days=7)
+    week_ago = sekai_py.utils.utcnow() - datetime.timedelta(days=7)
     # ...or the equivalent result can be achieved with datetime.datetime.now():
     week_ago = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=7)
     if member.created_at > week_ago:
@@ -276,12 +276,12 @@ Quick example for asynchronous webhooks:
 
     # before
     async with aiohttp.ClientSession() as session:
-        webhook = discord.Webhook.from_url('url-here', adapter=discord.AsyncWebhookAdapter(session))
+        webhook = sekai_py.Webhook.from_url('url-here', adapter=sekai_py.AsyncWebhookAdapter(session))
         await webhook.send('Hello World', username='Foo')
 
     # after
     async with aiohttp.ClientSession() as session:
-        webhook = discord.Webhook.from_url('url-here', session=session)
+        webhook = sekai_py.Webhook.from_url('url-here', session=session)
         await webhook.send('Hello World', username='Foo')
 
 Quick example for synchronous webhooks:
@@ -289,11 +289,11 @@ Quick example for synchronous webhooks:
 .. code:: python
 
     # before
-    webhook = discord.Webhook.partial(123456, 'token-here', adapter=discord.RequestsWebhookAdapter())
+    webhook = sekai_py.Webhook.partial(123456, 'token-here', adapter=sekai_py.RequestsWebhookAdapter())
     webhook.send('Hello World', username='Foo')
 
     # after
-    webhook = discord.SyncWebhook.partial(123456, 'token-here')
+    webhook = sekai_py.SyncWebhook.partial(123456, 'token-here')
     webhook.send('Hello World', username='Foo')
 
 The following breaking changes have been made:
@@ -746,7 +746,7 @@ This means that usage of the following utility methods is no longer possible:
         while True:
             try:
                 message = await self.next()
-            except discord.NoMoreItems:
+            except sekai_py.NoMoreItems:
                 break
             print(f'Found message with ID {message.id}')
 
@@ -783,7 +783,7 @@ This means that usage of the following utility methods is no longer possible:
         msg = await channel.history().get(author__name='Dave')
 
         # after
-        msg = await discord.utils.get(channel.history(), author__name='Dave')
+        msg = await sekai_py.utils.get(channel.history(), author__name='Dave')
 
 - ``AsyncIterator.find()``
 
@@ -796,7 +796,7 @@ This means that usage of the following utility methods is no longer possible:
         event = await guild.audit_logs().find(predicate)
 
         # after
-        event = await discord.utils.find(predicate, guild.audit_logs())
+        event = await sekai_py.utils.find(predicate, guild.audit_logs())
 
 - ``AsyncIterator.flatten()``
 
@@ -817,7 +817,7 @@ This means that usage of the following utility methods is no longer possible:
             ...
 
         # after
-        async for leader, *users in discord.utils.as_chunks(reaction.users(), 3):
+        async for leader, *users in sekai_py.utils.as_chunks(reaction.users(), 3):
             ...
 
 - ``AsyncIterator.map()``
@@ -895,12 +895,12 @@ Additionally, ``Embed.__eq__`` has been implemented thus embeds becoming unhasha
 .. code-block:: python
 
     # before
-    embed = discord.Embed(title='foo')
-    embed.title = discord.Embed.Empty
+    embed = sekai_py.Embed(title='foo')
+    embed.title = sekai_py.Embed.Empty
     embed == embed.copy() # False
 
     # after
-    embed = discord.Embed(title='foo')
+    embed = sekai_py.Embed(title='foo')
     embed.title = None
     embed == embed.copy() # True
     {embed, embed} # Raises TypeError
@@ -964,8 +964,8 @@ Logging Changes
 The library now provides a default logging configuration if using :meth:`Client.run`. To disable it, pass ``None`` to the ``log_handler`` keyword parameter. Since the library now provides a default logging configuration, certain methods were changed to no longer print to :data:`sys.stderr` but use the logger instead:
 
 - :meth:`Client.on_error`
-- :meth:`discord.ext.tasks.Loop.error`
-- :meth:`discord.ext.commands.Bot.on_command_error`
+- :meth:`sekai_py.ext.tasks.Loop.error`
+- :meth:`sekai_py.ext.commands.Bot.on_command_error`
 - :meth:`VoiceClient.play`
 
 For more information, check :doc:`logging`.
@@ -1244,7 +1244,7 @@ The following changes have been made:
             'emojis': 'Emojis Intent',
             ...,
         }
-        for name, value in discord.Intents.all():
+        for name, value in sekai_py.Intents.all():
             print(f'{friendly_names[name]}: {value}')
 
         # after
@@ -1253,7 +1253,7 @@ The following changes have been made:
             'emojis_and_stickers': 'Emojis Intent',
             ...,
         }
-        for name, value in discord.Intents.all():
+        for name, value in sekai_py.Intents.all():
             print(f'{friendly_names[name]}: {value}')
 
 - ``created_at`` is no longer part of :class:`abc.Snowflake`.

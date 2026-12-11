@@ -1,11 +1,11 @@
 # This example requires the 'members' privileged intent to function.
 
-import discord
+import sekai_py
 
 
-class MyClient(discord.Client):
+class MyClient(sekai_py.Client):
     # Suppress error on the User attribute being None since it fills up later
-    user: discord.ClientUser
+    user: sekai_py.ClientUser
 
     async def on_ready(self):
         print(f'Logged in as {self.user} (ID: {self.user.id})')
@@ -18,7 +18,7 @@ class MyClient(discord.Client):
             await guild.system_channel.send(to_send)
 
 
-intents = discord.Intents.default()
+intents = sekai_py.Intents.default()
 intents.members = True
 
 client = MyClient(intents=intents)

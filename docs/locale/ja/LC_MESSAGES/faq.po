@@ -366,8 +366,8 @@ msgid "Commands Extension"
 msgstr "コマンド拡張"
 
 #: ../../faq.rst:352
-msgid "Questions regarding ``discord.ext.commands`` belong here."
-msgstr "``discord.ext.commands`` に関する質問。"
+msgid "Questions regarding ``sekai_py.ext.commands`` belong here."
+msgstr "``sekai_py.ext.commands`` に関する質問。"
 
 #: ../../faq.rst:355
 msgid "Why does ``on_message`` make my commands stop working?"
@@ -427,8 +427,8 @@ msgid "Views and Modals"
 msgstr "ビューとモーダル"
 
 #: ../../faq.rst:435
-msgid "Questions regarding :class:`discord.ui.View`, :class:`discord.ui.Modal`, and their components such as buttons, select menus, etc."
-msgstr ":class:`discord.ui.View` 、 :class:`discord.ui.Modal` 、およびボタン、選択メニューなどそれらのコンポーネントに関する質問。"
+msgid "Questions regarding :class:`sekai_py.ui.View`, :class:`sekai_py.ui.Modal`, and their components such as buttons, select menus, etc."
+msgstr ":class:`sekai_py.ui.View` 、 :class:`sekai_py.ui.Modal` 、およびボタン、選択メニューなどそれらのコンポーネントに関する質問。"
 
 #: ../../faq.rst:438
 msgid "How can I disable all items on timeout?"
@@ -439,8 +439,8 @@ msgid "This requires three steps."
 msgstr "これには3つのステップが必要です。"
 
 #: ../../faq.rst:442
-msgid "Attach a message to the :class:`~discord.ui.View` using either the return type of :meth:`~abc.Messageable.send` or retrieving it via :meth:`Interaction.original_response`."
-msgstr ":meth:`~abc.Messageable.send` の戻り値の型を使用して、または :meth:`Interaction.original_response` から取得した :class:`~discord.ui.View` にメッセージを添付します。"
+msgid "Attach a message to the :class:`~sekai_py.ui.View` using either the return type of :meth:`~abc.Messageable.send` or retrieving it via :meth:`Interaction.original_response`."
+msgstr ":meth:`~abc.Messageable.send` の戻り値の型を使用して、または :meth:`Interaction.original_response` から取得した :class:`~sekai_py.ui.View` にメッセージを添付します。"
 
 #: ../../faq.rst:443
 msgid "Inside :meth:`~ui.View.on_timeout`, loop over all items inside the view and mark them disabled."

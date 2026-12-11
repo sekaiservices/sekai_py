@@ -2,7 +2,7 @@
 
 """
 
-Tests for discord.ext.tasks
+Tests for sekai_py.ext.tasks
 
 """
 
@@ -12,8 +12,8 @@ import datetime
 import pytest
 import sys
 
-from discord import utils
-from discord.ext import tasks
+from sekai_py import utils
+from sekai_py.ext import tasks
 
 
 @pytest.mark.asyncio

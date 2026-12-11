@@ -25,30 +25,30 @@ DEALINGS IN THE SOFTWARE.
 from __future__ import annotations
 from typing import List
 
-import discord
+import sekai_py
 import pytest
-from discord import app_commands
-from discord.utils import MISSING
+from sekai_py import app_commands
+from sekai_py.utils import MISSING
 
 
-async def free_function_autocomplete(interaction: discord.Interaction, current: str) -> List[app_commands.Choice[str]]:
+async def free_function_autocomplete(interaction: sekai_py.Interaction, current: str) -> List[app_commands.Choice[str]]:
     return []
 
 
-async def invalid_free_function(self, interaction: discord.Interaction, current: str) -> List[app_commands.Choice[str]]:
+async def invalid_free_function(self, interaction: sekai_py.Interaction, current: str) -> List[app_commands.Choice[str]]:
     return []
 
 
 class X(app_commands.Transformer):
-    async def autocomplete(self, interaction: discord.Interaction, current: str) -> List[app_commands.Choice[str]]:
+    async def autocomplete(self, interaction: sekai_py.Interaction, current: str) -> List[app_commands.Choice[str]]:
         return []
 
 
 class ClassBased:
-    async def autocomplete(self, interaction: discord.Interaction, current: str) -> List[app_commands.Choice[str]]:
+    async def autocomplete(self, interaction: sekai_py.Interaction, current: str) -> List[app_commands.Choice[str]]:
         return []
 
-    async def invalid(self, interaction: discord.Interaction, current: str, bad: int) -> List[app_commands.Choice[str]]:
+    async def invalid(self, interaction: sekai_py.Interaction, current: str, bad: int) -> List[app_commands.Choice[str]]:
         return []
 
 
@@ -60,7 +60,7 @@ invalid_bound_autocomplete = lookup.invalid
 def test_free_function_autocomplete():
     @app_commands.command()
     @app_commands.autocomplete(name=free_function_autocomplete)
-    async def cmd(interaction: discord.Interaction, name: str):
+    async def cmd(interaction: sekai_py.Interaction, name: str):
         ...
 
     param = cmd._params['name']
@@ -73,13 +73,13 @@ def test_invalid_free_function_autocomplete():
 
         @app_commands.command()
         @app_commands.autocomplete(name=invalid_free_function)
-        async def cmd(interaction: discord.Interaction, name: str):
+        async def cmd(interaction: sekai_py.Interaction, name: str):
             ...
 
 
 def test_transformer_autocomplete():
     @app_commands.command()
-    async def cmd(interaction: discord.Interaction, param: app_commands.Transform[str, X]):
+    async def cmd(interaction: sekai_py.Interaction, param: app_commands.Transform[str, X]):
         ...
 
     param = cmd._params['param']
@@ -95,7 +95,7 @@ second_instance = X()
 def test_multiple_transformer_autocomplete():
     @app_commands.command()
     async def cmd(
-        interaction: discord.Interaction,
+        interaction: sekai_py.Interaction,
         param: app_commands.Transform[str, first_instance],
         second: app_commands.Transform[str, second_instance],
     ):
@@ -115,7 +115,7 @@ def test_multiple_transformer_autocomplete():
 def test_bound_function_autocomplete():
     @app_commands.command()
     @app_commands.autocomplete(name=bound_autocomplete)
-    async def cmd(interaction: discord.Interaction, name: str):
+    async def cmd(interaction: sekai_py.Interaction, name: str):
         ...
 
     param = cmd._params['name']
@@ -129,18 +129,18 @@ def test_invalid_bound_function_autocomplete():
 
         @app_commands.command()
         @app_commands.autocomplete(name=invalid_bound_autocomplete)  # type: ignore
-        async def cmd(interaction: discord.Interaction, name: str):
+        async def cmd(interaction: sekai_py.Interaction, name: str):
             ...
 
 
 def test_group_function_autocomplete():
     class MyGroup(app_commands.Group):
         @app_commands.command()
-        async def foo(self, interaction: discord.Interaction, name: str):
+        async def foo(self, interaction: sekai_py.Interaction, name: str):
             ...
 
         @foo.autocomplete('name')
-        async def autocomplete(self, interaction: discord.Interaction, current: str) -> List[app_commands.Choice[str]]:
+        async def autocomplete(self, interaction: sekai_py.Interaction, current: str) -> List[app_commands.Choice[str]]:
             return []
 
     g = MyGroup()

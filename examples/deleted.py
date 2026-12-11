@@ -1,11 +1,11 @@
 # This example requires the 'message_content' privileged intent to function.
 
-import discord
+import sekai_py
 
 
-class MyClient(discord.Client):
+class MyClient(sekai_py.Client):
     # Suppress error on the User attribute being None since it fills up later
-    user: discord.ClientUser
+    user: sekai_py.ClientUser
 
     async def on_ready(self):
         print(f'Logged in as {self.user} (ID: {self.user.id})')
@@ -24,7 +24,7 @@ class MyClient(discord.Client):
         await message.channel.send(msg)
 
 
-intents = discord.Intents.default()
+intents = sekai_py.Intents.default()
 intents.message_content = True
 
 client = MyClient(intents=intents)

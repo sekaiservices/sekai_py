@@ -70,9 +70,9 @@ Linuxで音声サポートを導入するには、前述のコマンドを実行
 
 .. code:: py
 
-    import discord
+    import sekai_py
 
-    class MyClient(discord.Client):
+    class MyClient(sekai_py.Client):
         async def on_ready(self):
             print('Logged on as', self.user)
 
@@ -84,7 +84,7 @@ Linuxで音声サポートを導入するには、前述のコマンドを実行
             if message.content == 'ping':
                 await message.channel.send('pong')
 
-    intents = discord.Intents.default()
+    intents = sekai_py.Intents.default()
     intents.message_content = True
     client = MyClient(intents=intents)
     client.run('token')
@@ -94,10 +94,10 @@ Botの例
 
 .. code:: py
 
-    import discord
-    from discord.ext import commands
+    import sekai_py
+    from sekai_py.ext import commands
 
-    intents = discord.Intents.default()
+    intents = sekai_py.Intents.default()
     intents.message_content = True
     bot = commands.Bot(command_prefix='>', intents=intents)
 

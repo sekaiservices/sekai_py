@@ -1,6 +1,6 @@
 :orphan:
 
-.. currentmodule:: discord
+.. currentmodule:: sekai_py
 .. _faq:
 
 Frequently Asked Questions
@@ -105,11 +105,11 @@ For memory optimisation purposes, some activities are offered in slimmed-down ve
 
 Putting both of these pieces of info together, you get the following: ::
 
-    client = discord.Client(activity=discord.Game(name='my game'))
+    client = sekai_py.Client(activity=sekai_py.Game(name='my game'))
 
     # or, for watching:
-    activity = discord.Activity(name='my activity', type=discord.ActivityType.watching)
-    client = discord.Client(activity=activity)
+    activity = sekai_py.Activity(name='my activity', type=sekai_py.ActivityType.watching)
+    client = sekai_py.Client(activity=activity)
 
 How do I send a message to a specific channel?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -150,18 +150,18 @@ to pass to Discord when uploading.
 
 If you want to upload an image it's as simple as: ::
 
-    await channel.send(file=discord.File('my_file.png'))
+    await channel.send(file=sekai_py.File('my_file.png'))
 
 If you have a file-like object you can do as follows: ::
 
     with open('my_file.png', 'rb') as fp:
-        await channel.send(file=discord.File(fp, 'new_filename.png'))
+        await channel.send(file=sekai_py.File(fp, 'new_filename.png'))
 
 To upload multiple files, you can use the ``files`` keyword argument instead of ``file``\: ::
 
     my_files = [
-        discord.File('result.zip'),
-        discord.File('teaser_graph.png'),
+        sekai_py.File('result.zip'),
+        sekai_py.File('teaser_graph.png'),
     ]
     await channel.send(files=my_files)
 
@@ -178,7 +178,7 @@ and then pass an :class:`io.BytesIO` instance to :class:`File` like so:
             if resp.status != 200:
                 return await channel.send('Could not download file...')
             data = io.BytesIO(await resp.read())
-            await channel.send(file=discord.File(data, 'cool_image.png'))
+            await channel.send(file=sekai_py.File(data, 'cool_image.png'))
 
 
 How can I add a reaction to a message?
@@ -220,7 +220,7 @@ Quick example:
     await message.add_reaction(emoji)
 
     # no ID, do a lookup
-    emoji = discord.utils.get(guild.emojis, name='LUL')
+    emoji = sekai_py.utils.get(guild.emojis, name='LUL')
     if emoji:
         await message.add_reaction(emoji)
 
@@ -254,7 +254,7 @@ this together we can do the following:
             # an error happened sending the message
             pass
 
-    voice.play(discord.FFmpegPCMAudio(url), after=my_after)
+    voice.play(sekai_py.FFmpegPCMAudio(url), after=my_after)
 
 How do I run something in the background?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -294,12 +294,12 @@ Quick example:
 .. code-block:: python3
 
     # find a guild by name
-    guild = discord.utils.get(client.guilds, name='My Server')
+    guild = sekai_py.utils.get(client.guilds, name='My Server')
 
     # make sure to check if it's found
     if guild is not None:
         # find a channel by name
-        channel = discord.utils.get(guild.text_channels, name='cool-channel')
+        channel = sekai_py.utils.get(guild.text_channels, name='cool-channel')
 
 How do I make a web request?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -335,8 +335,8 @@ Quick example:
 
 .. code-block:: python3
 
-    file = discord.File("path/to/my/image.png", filename="image.png")
-    embed = discord.Embed()
+    file = sekai_py.File("path/to/my/image.png", filename="image.png")
+    embed = sekai_py.Embed()
     embed.set_image(url="attachment://image.png")
     await channel.send(file=file, embed=embed)
 
@@ -349,7 +349,7 @@ This event is now available in the library and Discord as of version 2.2. It can
 Commands Extension
 -------------------
 
-Questions regarding ``discord.ext.commands`` belong here.
+Questions regarding ``sekai_py.ext.commands`` belong here.
 
 Why does ``on_message`` make my commands stop working?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -432,14 +432,14 @@ This could then be used as ``?git push origin master``.
 Views and Modals
 -----------------
 
-Questions regarding :class:`discord.ui.View`, :class:`discord.ui.Modal`, and their components such as buttons, select menus, etc.
+Questions regarding :class:`sekai_py.ui.View`, :class:`sekai_py.ui.Modal`, and their components such as buttons, select menus, etc.
 
 How can I disable all items on timeout?
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 This requires three steps.
 
-1. Attach a message to the :class:`~discord.ui.View` using either the return type of :meth:`~abc.Messageable.send` or retrieving it via :attr:`InteractionCallbackResponse.resource`.
+1. Attach a message to the :class:`~sekai_py.ui.View` using either the return type of :meth:`~abc.Messageable.send` or retrieving it via :attr:`InteractionCallbackResponse.resource`.
 2. Inside :meth:`~ui.View.on_timeout`, loop over all items inside the view and mark them disabled.
 3. Edit the message we retrieved in step 1 with the newly modified view.
 
@@ -447,7 +447,7 @@ Putting it all together, we can do this in a text command:
 
 .. code-block:: python3
 
-    class MyView(discord.ui.View):
+    class MyView(sekai_py.ui.View):
         async def on_timeout(self) -> None:
             # Step 2
             for item in self.children:
@@ -456,8 +456,8 @@ Putting it all together, we can do this in a text command:
             # Step 3
             await self.message.edit(view=self)
 
-        @discord.ui.button(label='Example')
-        async def example_button(self, interaction: discord.Interaction, button: discord.ui.Button):
+        @sekai_py.ui.button(label='Example')
+        async def example_button(self, interaction: sekai_py.Interaction, button: sekai_py.ui.Button):
             await interaction.response.send_message('Hello!', ephemeral=True)
 
     @bot.command()
@@ -482,7 +482,7 @@ Putting it all together, using the previous view definition:
         # Step 1
         resource = callback.resource
         # making sure it's an interaction response message
-        if isinstance(resource, discord.InteractionMessage):
+        if isinstance(resource, sekai_py.InteractionMessage):
             view.message = resource
 
 
@@ -514,7 +514,7 @@ The most straightforward way is to use the :meth:`~app_commands.guilds` decorato
 .. code-block:: python3
 
     @app_commands.command()  # or @tree.command()
-    @app_commands.guilds(123456789012345678)  # or @app_commands.guilds(discord.Object(123456789012345678))
+    @app_commands.guilds(123456789012345678)  # or @app_commands.guilds(sekai_py.Object(123456789012345678))
     async def ping(interaction: Interaction):
         await interaction.response.send_message("Pong!")
 
@@ -530,7 +530,7 @@ After that, you must :meth:`~app_commands.CommandTree.sync` the command tree for
 
 .. code-block:: python3
 
-    await tree.sync(guild=discord.Object(123456789012345678))
+    await tree.sync(guild=sekai_py.Object(123456789012345678))
 
 Other methods to restrict commands to specific guilds include:
 
@@ -538,7 +538,7 @@ Other methods to restrict commands to specific guilds include:
 
     .. code-block:: python3
 
-        @tree.command(guild=discord.Object(123456789012345678))
+        @tree.command(guild=sekai_py.Object(123456789012345678))
         async def ping(interaction: Interaction):
             await interaction.response.send_message("Pong!")
 
@@ -550,7 +550,7 @@ Other methods to restrict commands to specific guilds include:
         async def ping(interaction: Interaction):
             await interaction.response.send_message("Pong!")
 
-        tree.add_command(ping, guild=discord.Object(123456789012345678))
+        tree.add_command(ping, guild=sekai_py.Object(123456789012345678))
 
     .. warning::
 
@@ -570,7 +570,7 @@ Other methods to restrict commands to specific guilds include:
                 await interaction.response.send_message("Pong!")
 
         async def setup(bot: commands.Bot) -> None:
-            await bot.add_cog(MyCog(...), guild=discord.Object(123456789012345678))
+            await bot.add_cog(MyCog(...), guild=sekai_py.Object(123456789012345678))
 
 - Using :meth:`~app_commands.CommandTree.copy_global_to`:
 
@@ -578,4 +578,4 @@ Other methods to restrict commands to specific guilds include:
 
     .. code-block:: python3
 
-        tree.copy_global_to(guild=discord.Object(123456789012345678))
+        tree.copy_global_to(guild=sekai_py.Object(123456789012345678))

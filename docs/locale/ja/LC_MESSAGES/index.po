@@ -18,12 +18,12 @@ msgstr ""
 "Language: ja_JP\n"
 
 #: ../../index.rst:59
-msgid "discord.ext.commands API Reference"
-msgstr "discord.ext.commands API リファレンス"
+msgid "sekai_py.ext.commands API Reference"
+msgstr "sekai_py.ext.commands API リファレンス"
 
 #: ../../index.rst:59
-msgid "discord.ext.tasks API Reference"
-msgstr "discord.ext.tasks API リファレンス"
+msgid "sekai_py.ext.tasks API Reference"
+msgstr "sekai_py.ext.tasks API リファレンス"
 
 #: ../../index.rst:7
 msgid "Welcome to discord.py"
@@ -70,8 +70,8 @@ msgid "**First steps:** :doc:`intro` | :doc:`quickstart` | :doc:`logging`"
 msgstr "**初めの一歩:** :doc:`intro` | :doc:`quickstart` | :doc:`logging`"
 
 #: ../../index.rst:29
-msgid "**Working with Discord:** :doc:`discord` | :doc:`intents`"
-msgstr "**Discordでの作業:** :doc:`discord` | :doc:`intents`"
+msgid "**Working with Discord:** :doc:`sekai_py` | :doc:`intents`"
+msgstr "**Discordでの作業:** :doc:`sekai_py` | :doc:`intents`"
 
 #: ../../index.rst:30
 msgid "**Examples:** Many examples are available in the :resource:`repository <examples>`."
@@ -90,8 +90,8 @@ msgid "Try the :doc:`faq` first, it's got answers to all common questions."
 msgstr "初めに :doc:`faq` を確認してみましょう。よくある質問に対する回答がまとめられています。"
 
 #: ../../index.rst:38
-msgid "Ask us and hang out with us in our :resource:`Discord <discord>` server."
-msgstr ":resource:`Discord <discord>` サーバーに参加し、質問してみましょう。"
+msgid "Ask us and hang out with us in our :resource:`Discord <sekai_py>` server."
+msgstr ":resource:`Discord <sekai_py>` サーバーに参加し、質問してみましょう。"
 
 #: ../../index.rst:39
 msgid "If you're looking for something specific, try the :ref:`index <genindex>` or :ref:`searching <search>`."

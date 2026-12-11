@@ -24,7 +24,7 @@ DEALINGS IN THE SOFTWARE.
 
 from __future__ import annotations
 
-import discord
+import sekai_py
 import pytest
 
 
@@ -48,7 +48,7 @@ import pytest
     ],
 )
 def test_from_str(value, expected):
-    assert discord.Colour.from_str(value) == discord.Colour(expected)
+    assert sekai_py.Colour.from_str(value) == sekai_py.Colour(expected)
 
 
 @pytest.mark.parametrize(
@@ -74,49 +74,49 @@ def test_from_str(value, expected):
 )
 def test_from_str_failures(value):
     with pytest.raises(ValueError):
-        discord.Colour.from_str(value)
+        sekai_py.Colour.from_str(value)
 
 
 @pytest.mark.parametrize(
     ('value', 'expected'),
     [
-        (discord.Colour.default(), 0x000000),
-        (discord.Colour.teal(), 0x1ABC9C),
-        (discord.Colour.dark_teal(), 0x11806A),
-        (discord.Colour.brand_green(), 0x57F287),
-        (discord.Colour.green(), 0x2ECC71),
-        (discord.Colour.dark_green(), 0x1F8B4C),
-        (discord.Colour.blue(), 0x3498DB),
-        (discord.Colour.dark_blue(), 0x206694),
-        (discord.Colour.purple(), 0x9B59B6),
-        (discord.Colour.dark_purple(), 0x71368A),
-        (discord.Colour.magenta(), 0xE91E63),
-        (discord.Colour.dark_magenta(), 0xAD1457),
-        (discord.Colour.gold(), 0xF1C40F),
-        (discord.Colour.dark_gold(), 0xC27C0E),
-        (discord.Colour.orange(), 0xE67E22),
-        (discord.Colour.dark_orange(), 0xA84300),
-        (discord.Colour.brand_red(), 0xED4245),
-        (discord.Colour.red(), 0xE74C3C),
-        (discord.Colour.dark_red(), 0x992D22),
-        (discord.Colour.lighter_grey(), 0x95A5A6),
-        (discord.Colour.dark_grey(), 0x607D8B),
-        (discord.Colour.light_grey(), 0x979C9F),
-        (discord.Colour.darker_grey(), 0x546E7A),
-        (discord.Colour.og_blurple(), 0x7289DA),
-        (discord.Colour.blurple(), 0x5865F2),
-        (discord.Colour.greyple(), 0x99AAB5),
-        (discord.Colour.ash_theme(), 0x2E2E34),
-        (discord.Colour.dark_theme(), 0x1A1A1E),
-        (discord.Colour.onyx_theme(), 0x070709),
-        (discord.Colour.light_theme(), 0xFBFBFB),
-        (discord.Colour.fuchsia(), 0xEB459E),
-        (discord.Colour.yellow(), 0xFEE75C),
-        (discord.Colour.ash_embed(), 0x37373E),
-        (discord.Colour.dark_embed(), 0x242429),
-        (discord.Colour.onyx_embed(), 0x131416),
-        (discord.Colour.light_embed(), 0xFFFFFF),
-        (discord.Colour.pink(), 0xEB459F),
+        (sekai_py.Colour.default(), 0x000000),
+        (sekai_py.Colour.teal(), 0x1ABC9C),
+        (sekai_py.Colour.dark_teal(), 0x11806A),
+        (sekai_py.Colour.brand_green(), 0x57F287),
+        (sekai_py.Colour.green(), 0x2ECC71),
+        (sekai_py.Colour.dark_green(), 0x1F8B4C),
+        (sekai_py.Colour.blue(), 0x3498DB),
+        (sekai_py.Colour.dark_blue(), 0x206694),
+        (sekai_py.Colour.purple(), 0x9B59B6),
+        (sekai_py.Colour.dark_purple(), 0x71368A),
+        (sekai_py.Colour.magenta(), 0xE91E63),
+        (sekai_py.Colour.dark_magenta(), 0xAD1457),
+        (sekai_py.Colour.gold(), 0xF1C40F),
+        (sekai_py.Colour.dark_gold(), 0xC27C0E),
+        (sekai_py.Colour.orange(), 0xE67E22),
+        (sekai_py.Colour.dark_orange(), 0xA84300),
+        (sekai_py.Colour.brand_red(), 0xED4245),
+        (sekai_py.Colour.red(), 0xE74C3C),
+        (sekai_py.Colour.dark_red(), 0x992D22),
+        (sekai_py.Colour.lighter_grey(), 0x95A5A6),
+        (sekai_py.Colour.dark_grey(), 0x607D8B),
+        (sekai_py.Colour.light_grey(), 0x979C9F),
+        (sekai_py.Colour.darker_grey(), 0x546E7A),
+        (sekai_py.Colour.og_blurple(), 0x7289DA),
+        (sekai_py.Colour.blurple(), 0x5865F2),
+        (sekai_py.Colour.greyple(), 0x99AAB5),
+        (sekai_py.Colour.ash_theme(), 0x2E2E34),
+        (sekai_py.Colour.dark_theme(), 0x1A1A1E),
+        (sekai_py.Colour.onyx_theme(), 0x070709),
+        (sekai_py.Colour.light_theme(), 0xFBFBFB),
+        (sekai_py.Colour.fuchsia(), 0xEB459E),
+        (sekai_py.Colour.yellow(), 0xFEE75C),
+        (sekai_py.Colour.ash_embed(), 0x37373E),
+        (sekai_py.Colour.dark_embed(), 0x242429),
+        (sekai_py.Colour.onyx_embed(), 0x131416),
+        (sekai_py.Colour.light_embed(), 0xFFFFFF),
+        (sekai_py.Colour.pink(), 0xEB459F),
     ],
 )
 def test_static_colours(value, expected):
@@ -126,12 +126,12 @@ def test_static_colours(value, expected):
 @pytest.mark.parametrize(
     ('value', 'property', 'expected'),
     [
-        (discord.Colour(0x000000), 'r', 0),
-        (discord.Colour(0xFFFFFF), 'g', 255),
-        (discord.Colour(0xABCDEF), 'b', 239),
-        (discord.Colour(0x44243B), 'r', 68),
-        (discord.Colour(0x333D8F), 'g', 61),
-        (discord.Colour(0xDBFF00), 'b', 0),
+        (sekai_py.Colour(0x000000), 'r', 0),
+        (sekai_py.Colour(0xFFFFFF), 'g', 255),
+        (sekai_py.Colour(0xABCDEF), 'b', 239),
+        (sekai_py.Colour(0x44243B), 'r', 68),
+        (sekai_py.Colour(0x333D8F), 'g', 61),
+        (sekai_py.Colour(0xDBFF00), 'b', 0),
     ],
 )
 def test_colour_properties(value, property, expected):

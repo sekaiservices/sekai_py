@@ -1,4 +1,4 @@
-.. currentmodule:: discord
+.. currentmodule:: sekai_py
 
 API Reference
 ===============
@@ -176,9 +176,9 @@ PCMVolumeTransformer
 Opus Library
 ~~~~~~~~~~~~~
 
-.. autofunction:: discord.opus.load_opus
+.. autofunction:: sekai_py.opus.load_opus
 
-.. autofunction:: discord.opus.is_loaded
+.. autofunction:: sekai_py.opus.is_loaded
 
 .. _discord-api-events:
 
@@ -191,9 +191,9 @@ There are two ways to register an event, the first way is through the use of
 :meth:`Client.event`. The second way is through subclassing :class:`Client` and
 overriding the specific events. For example: ::
 
-    import discord
+    import sekai_py
 
-    class MyClient(discord.Client):
+    class MyClient(sekai_py.Client):
         async def on_message(self, message):
             if message.author == self.user:
                 return
@@ -683,7 +683,7 @@ Guilds
         Audit log entries received through the gateway are subject to data retrieval
         from cache rather than REST. This means that some data might not be present
         when you expect it to be. For example, the :attr:`AuditLogEntry.target`
-        attribute will usually be a :class:`discord.Object` and the
+        attribute will usually be a :class:`sekai_py.Object` and the
         :attr:`AuditLogEntry.user` attribute will depend on user and member cache.
 
         To get the user ID of entry, :attr:`AuditLogEntry.user_id` can be used instead.
@@ -798,7 +798,7 @@ Interactions
 
         This is a low level function that is not generally meant to be used.
         If you are working with components, consider using the callbacks associated
-        with the :class:`~discord.ui.View` instead as it provides a nicer user experience.
+        with the :class:`~sekai_py.ui.View` instead as it provides a nicer user experience.
 
     .. versionadded:: 2.0
 
@@ -1593,29 +1593,29 @@ Voice
 Utility Functions
 -----------------
 
-.. autofunction:: discord.utils.find
+.. autofunction:: sekai_py.utils.find
 
-.. autofunction:: discord.utils.get
+.. autofunction:: sekai_py.utils.get
 
-.. autofunction:: discord.utils.setup_logging
+.. autofunction:: sekai_py.utils.setup_logging
 
-.. autofunction:: discord.utils.maybe_coroutine
+.. autofunction:: sekai_py.utils.maybe_coroutine
 
-.. autofunction:: discord.utils.snowflake_time
+.. autofunction:: sekai_py.utils.snowflake_time
 
-.. autofunction:: discord.utils.time_snowflake
+.. autofunction:: sekai_py.utils.time_snowflake
 
-.. autofunction:: discord.utils.oauth_url
+.. autofunction:: sekai_py.utils.oauth_url
 
-.. autofunction:: discord.utils.remove_markdown
+.. autofunction:: sekai_py.utils.remove_markdown
 
-.. autofunction:: discord.utils.escape_markdown
+.. autofunction:: sekai_py.utils.escape_markdown
 
-.. autofunction:: discord.utils.escape_mentions
+.. autofunction:: sekai_py.utils.escape_mentions
 
 .. class:: ResolvedInvite
 
-    A data class which represents a resolved invite returned from :func:`discord.utils.resolve_invite`.
+    A data class which represents a resolved invite returned from :func:`sekai_py.utils.resolve_invite`.
 
     .. attribute:: code
 
@@ -1629,20 +1629,20 @@ Utility Functions
 
         :type: Optional[:class:`int`]
 
-.. autofunction:: discord.utils.resolve_invite
+.. autofunction:: sekai_py.utils.resolve_invite
 
-.. autofunction:: discord.utils.resolve_template
+.. autofunction:: sekai_py.utils.resolve_template
 
-.. autofunction:: discord.utils.sleep_until
+.. autofunction:: sekai_py.utils.sleep_until
 
-.. autofunction:: discord.utils.utcnow
+.. autofunction:: sekai_py.utils.utcnow
 
-.. autofunction:: discord.utils.format_dt
+.. autofunction:: sekai_py.utils.format_dt
 
-.. autofunction:: discord.utils.as_chunks
+.. autofunction:: sekai_py.utils.as_chunks
 
 .. data:: MISSING
-    :module: discord.utils
+    :module: sekai_py.utils
 
     A type safe sentinel used in the library to represent something as missing. Used to distinguish from ``None`` values.
 
@@ -2945,7 +2945,7 @@ of :class:`enum.Enum`.
 
         When this is the action, the type of :attr:`~AuditLogEntry.target` is
         a :class:`PartialIntegration` for an integrations general permissions,
-        :class:`~discord.app_commands.AppCommand` for a specific commands permissions,
+        :class:`~sekai_py.app_commands.AppCommand` for a specific commands permissions,
         or :class:`Object` with the ID of the command or integration which
         was updated.
 
@@ -4771,7 +4771,7 @@ AuditLogDiff
 
         List of permissions for the app command.
 
-        :type: List[:class:`~discord.app_commands.AppCommandPermissions`]
+        :type: List[:class:`~sekai_py.app_commands.AppCommandPermissions`]
 
     .. attribute:: enabled
 
@@ -5028,53 +5028,53 @@ This library has a module related to abstract base classes, in which all the ABC
 Snowflake
 ~~~~~~~~~~
 
-.. attributetable:: discord.abc.Snowflake
+.. attributetable:: sekai_py.abc.Snowflake
 
-.. autoclass:: discord.abc.Snowflake()
+.. autoclass:: sekai_py.abc.Snowflake()
     :members:
 
 User
 ~~~~~
 
-.. attributetable:: discord.abc.User
+.. attributetable:: sekai_py.abc.User
 
-.. autoclass:: discord.abc.User()
+.. autoclass:: sekai_py.abc.User()
     :members:
 
 PrivateChannel
 ~~~~~~~~~~~~~~~
 
-.. attributetable:: discord.abc.PrivateChannel
+.. attributetable:: sekai_py.abc.PrivateChannel
 
-.. autoclass:: discord.abc.PrivateChannel()
+.. autoclass:: sekai_py.abc.PrivateChannel()
     :members:
 
 GuildChannel
 ~~~~~~~~~~~~~
 
-.. attributetable:: discord.abc.GuildChannel
+.. attributetable:: sekai_py.abc.GuildChannel
 
-.. autoclass:: discord.abc.GuildChannel()
+.. autoclass:: sekai_py.abc.GuildChannel()
     :members:
 
 Messageable
 ~~~~~~~~~~~~
 
-.. attributetable:: discord.abc.Messageable
+.. attributetable:: sekai_py.abc.Messageable
 
-.. autoclass:: discord.abc.Messageable()
+.. autoclass:: sekai_py.abc.Messageable()
     :members:
     :exclude-members: typing
 
-    .. automethod:: discord.abc.Messageable.typing
+    .. automethod:: sekai_py.abc.Messageable.typing
         :async-with:
 
 Connectable
 ~~~~~~~~~~~~
 
-.. attributetable:: discord.abc.Connectable
+.. attributetable:: sekai_py.abc.Connectable
 
-.. autoclass:: discord.abc.Connectable()
+.. autoclass:: sekai_py.abc.Connectable()
     :members:
 
 .. _discord_api_models:
@@ -5096,7 +5096,7 @@ the user of the library.
     If you want to get one of these model classes instances they'd have to be through
     the cache, and a common way of doing so is through the :func:`utils.find` function
     or attributes of model classes that you receive from the events specified in the
-    :ref:`discord-api-events`.
+    :ref:`sekai_py-api-events`.
 
 .. note::
 
@@ -6218,9 +6218,9 @@ The following exceptions are thrown by the library.
 
 .. autoexception:: FFmpegProcessError
 
-.. autoexception:: discord.opus.OpusError
+.. autoexception:: sekai_py.opus.OpusError
 
-.. autoexception:: discord.opus.OpusNotLoaded
+.. autoexception:: sekai_py.opus.OpusNotLoaded
 
 Exception Hierarchy
 ~~~~~~~~~~~~~~~~~~~~~

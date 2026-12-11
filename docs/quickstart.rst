@@ -2,7 +2,7 @@
 
 .. _quickstart:
 
-.. currentmodule:: discord
+.. currentmodule:: sekai_py
 
 Quickstart
 ============
@@ -21,12 +21,12 @@ It looks something like this:
 
     # This example requires the 'message_content' intent.
 
-    import discord
+    import sekai_py
 
-    intents = discord.Intents.default()
+    intents = sekai_py.Intents.default()
     intents.message_content = True
 
-    client = discord.Client(intents=intents)
+    client = sekai_py.Client(intents=intents)
 
     @client.event
     async def on_ready():
@@ -63,7 +63,7 @@ There's a lot going on here, so let's walk you through it step by step.
    then we send a message in the channel it was used in with ``'Hello!'``. This is a basic way of 
    handling commands, which can be later automated with the :doc:`./ext/commands/index` framework.
 6. Finally, we run the bot with our login token. If you need help getting your token or creating a bot,
-   look in the :ref:`discord-intro` section.
+   look in the :ref:`sekai_py-intro` section.
 
 
 Now that we've made a bot, we have to *run* the bot. Luckily, this is simple since this is just a

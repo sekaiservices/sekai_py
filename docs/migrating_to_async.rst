@@ -1,6 +1,6 @@
 :orphan:
 
-.. currentmodule:: discord
+.. currentmodule:: sekai_py
 
 .. _migrating-to-async:
 
@@ -91,7 +91,7 @@ After:
     def on_socket_raw_send(payload): pass
 
 Note that ``on_status`` was removed. If you want its functionality, use :func:`on_member_update`.
-See :ref:`discord-api-events` for more information. Other removed events include ``on_socket_closed``, ``on_socket_receive``, and ``on_socket_opened``.
+See :ref:`sekai_py-api-events` for more information. Other removed events include ``on_socket_closed``, ``on_socket_receive``, and ``on_socket_opened``.
 
 
 Coroutines
@@ -175,12 +175,12 @@ After:
 
 .. code-block:: python3
 
-    server.region == discord.ServerRegion.us_west
-    member.status = discord.Status.online
-    channel.type == discord.ChannelType.text
+    server.region == sekai_py.ServerRegion.us_west
+    member.status = sekai_py.Status.online
+    channel.type == sekai_py.ChannelType.text
 
 The main reason for this change was to reduce the use of finicky strings in the API as this
-could give users a false sense of power. More information can be found in the :ref:`discord-api-enums` page.
+could give users a false sense of power. More information can be found in the :ref:`sekai_py-api-enums` page.
 
 Properties
 -----------
@@ -300,10 +300,10 @@ event loop then doing so is quite straightforward:
 
 .. code-block:: python3
 
-    import discord
+    import sekai_py
     import asyncio
 
-    client = discord.Client()
+    client = sekai_py.Client()
 
     @asyncio.coroutine
     def main_task():

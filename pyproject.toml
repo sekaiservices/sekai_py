@@ -79,13 +79,13 @@ dev = [
 
 [tool.setuptools]
 packages = [
-    "discord",
-    "discord.types",
-    "discord.ui",
-    "discord.webhook",
-    "discord.app_commands",
-    "discord.ext.commands",
-    "discord.ext.tasks",
+    "sekai_py",
+    "sekai_py.types",
+    "sekai_py.ui",
+    "sekai_py.webhook",
+    "sekai_py.app_commands",
+    "sekai_py.ext.commands",
+    "sekai_py.ext.tasks",
 ]
 include-package-data = true
 
@@ -102,8 +102,9 @@ quote-style = "single"
 
 [tool.coverage.run]
 omit = [
-    "discord/__main__.py",
-    "discord/types/*",
+    "sekai_py/__main__.py",
+    "sekai_py/sekai.py",
+    "sekai_py/types/*",
     "*/_types.py",
 ]
 
@@ -115,13 +116,13 @@ exclude_lines = [
 
 [tool.pyright]
 include = [
-    "discord",
-    "discord/app_commands",
-    "discord/types",
-    "discord/ui",
-    "discord/ext",
-    "discord/ext/commands",
-    "discord/ext/tasks",
+    "sekai_py",
+    "sekai_py/app_commands",
+    "sekai_py/types",
+    "sekai_py/ui",
+    "sekai_py/ext",
+    "sekai_py/ext/commands",
+    "sekai_py/ext/tasks",
 ]
 exclude = [
     "**/__pycache__",

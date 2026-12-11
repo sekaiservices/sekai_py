@@ -1,6 +1,6 @@
 .. _discord_ext_tasks:
 
-``discord.ext.tasks`` -- asyncio.Task helpers
+``sekai_py.ext.tasks`` -- asyncio.Task helpers
 ====================================================
 
 .. versionadded:: 1.1.0
@@ -16,11 +16,11 @@ The goal of this discord.py extension is to abstract all these worries away from
 Recipes
 ---------
 
-A simple background task in a :class:`~discord.ext.commands.Cog`:
+A simple background task in a :class:`~sekai_py.ext.commands.Cog`:
 
 .. code-block:: python3
 
-    from discord.ext import tasks, commands
+    from sekai_py.ext import tasks, commands
 
     class MyCog(commands.Cog):
         def __init__(self):
@@ -40,7 +40,7 @@ Adding an exception to handle during reconnect:
 .. code-block:: python3
 
     import asyncpg
-    from discord.ext import tasks, commands
+    from sekai_py.ext import tasks, commands
 
     class MyCog(commands.Cog):
         def __init__(self, bot):
@@ -62,8 +62,8 @@ Looping a certain amount of times before exiting:
 
 .. code-block:: python3
 
-    from discord.ext import tasks
-    import discord
+    from sekai_py.ext import tasks
+    import sekai_py
 
     @tasks.loop(seconds=5.0, count=5)
     async def slow_count():
@@ -73,7 +73,7 @@ Looping a certain amount of times before exiting:
     async def after_slow_count():
         print('done!')
 
-    class MyClient(discord.Client):
+    class MyClient(sekai_py.Client):
         async def setup_hook(self):
             slow_count.start()
 
@@ -81,7 +81,7 @@ Waiting until the bot is ready before the loop starts:
 
 .. code-block:: python3
 
-    from discord.ext import tasks, commands
+    from sekai_py.ext import tasks, commands
 
     class MyCog(commands.Cog):
         def __init__(self, bot):
@@ -106,7 +106,7 @@ Doing something during cancellation:
 
 .. code-block:: python3
 
-    from discord.ext import tasks, commands
+    from sekai_py.ext import tasks, commands
     import asyncio
 
     class MyCog(commands.Cog):
@@ -140,7 +140,7 @@ Doing something at a specific time each day:
 .. code-block:: python3
 
     import datetime
-    from discord.ext import commands, tasks
+    from sekai_py.ext import commands, tasks
 
     utc = datetime.timezone.utc
 
@@ -164,7 +164,7 @@ Doing something at multiple specific times each day:
 .. code-block:: python3
 
     import datetime
-    from discord.ext import commands, tasks
+    from sekai_py.ext import commands, tasks
 
     utc = datetime.timezone.utc
 
@@ -192,9 +192,9 @@ Doing something at multiple specific times each day:
 API Reference
 ---------------
 
-.. attributetable:: discord.ext.tasks.Loop
+.. attributetable:: sekai_py.ext.tasks.Loop
 
-.. autoclass:: discord.ext.tasks.Loop()
+.. autoclass:: sekai_py.ext.tasks.Loop()
     :members:
     :special-members: __call__
     :exclude-members: after_loop, before_loop, error
@@ -208,5 +208,5 @@ API Reference
     .. automethod:: Loop.error()
         :decorator:
 
-.. autofunction:: discord.ext.tasks.loop
+.. autofunction:: sekai_py.ext.tasks.loop
     :decorator:

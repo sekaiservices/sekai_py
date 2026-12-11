@@ -70,8 +70,8 @@ msgid "Afterwards, we check if the :class:`Message.content` starts with ``'$hell
 msgstr "その後、 :class:`Message.content` が ``'$hello'`` から始まるかどうかを確認し、当てはまればそのチャンネルに ``'Hello!'`` という返事を送信します。これはコマンドを処理する基本的な方法であり、後で :doc:`./ext/commands/index` フレームワークを使用して自動化できます。"
 
 #: ../../quickstart.rst:65
-msgid "Finally, we run the bot with our login token. If you need help getting your token or creating a bot, look in the :ref:`discord-intro` section."
-msgstr "最後に、ログイン用トークンを用いてBotを起動します。トークンの取得やBotの作成について分からないことがあれば、 :ref:`discord-intro` を参照してください。"
+msgid "Finally, we run the bot with our login token. If you need help getting your token or creating a bot, look in the :ref:`sekai_py-intro` section."
+msgstr "最後に、ログイン用トークンを用いてBotを起動します。トークンの取得やBotの作成について分からないことがあれば、 :ref:`sekai_py-intro` を参照してください。"
 
 #: ../../quickstart.rst:69
 msgid "Now that we've made a bot, we have to *run* the bot. Luckily, this is simple since this is just a Python script, we can run it directly."

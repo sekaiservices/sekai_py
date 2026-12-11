@@ -220,7 +220,7 @@ msgstr "Python 3.7で、自動的に非同期のイベントループを作成�
 
 #: ../../migrating.rst:75
 msgid "In order to support this, the way discord.py handles the :mod:`asyncio` event loop has changed."
-msgstr "これをサポートするために、discord.pyの :mod:`asyncio` のイベントループの扱い方が変更されました。"
+msgstr "これをサポートするために、sekai_py.pyの :mod:`asyncio` のイベントループの扱い方が変更されました。"
 
 #: ../../migrating.rst:77
 msgid "This allows you to rather than using :meth:`Client.run` create your own asynchronous loop to setup other asynchronous code as needed."
@@ -235,7 +235,7 @@ msgid "Quick example:"
 msgstr "簡単な例:"
 
 #: ../../migrating.rst:95
-msgid "A new :meth:`~Client.setup_hook` method has also been added to the :class:`Client` class. This method is called after login but before connecting to the discord gateway."
+msgid "A new :meth:`~Client.setup_hook` method has also been added to the :class:`Client` class. This method is called after login but before connecting to the sekai_py gateway."
 msgstr ":class:`Client` クラスに :meth:`~Client.setup_hook` メソッドが追加されました。このメソッドはログイン後、Discordゲートウェイに接続前に呼び出されます。"
 
 #: ../../migrating.rst:98
@@ -275,12 +275,12 @@ msgid ":class:`AutoShardedClient`"
 msgstr ":class:`AutoShardedClient`"
 
 #: ../../migrating.rst:137
-msgid ":class:`~discord.ext.commands.Bot`"
-msgstr ":class:`~discord.ext.commands.Bot`"
+msgid ":class:`~sekai_py.ext.commands.Bot`"
+msgstr ":class:`~sekai_py.ext.commands.Bot`"
 
 #: ../../migrating.rst:138
-msgid ":class:`~discord.ext.commands.AutoShardedBot`"
-msgstr ":class:`~discord.ext.commands.AutoShardedBot`"
+msgid ":class:`~sekai_py.ext.commands.AutoShardedBot`"
+msgstr ":class:`~sekai_py.ext.commands.AutoShardedBot`"
 
 #: ../../migrating.rst:142
 msgid "Abstract Base Classes Changes"
@@ -1758,12 +1758,12 @@ msgid ":meth:`Client.on_error`"
 msgstr ":meth:`Client.on_error`"
 
 #: ../../migrating.rst:967
-msgid ":meth:`discord.ext.tasks.Loop.error`"
-msgstr ":meth:`discord.ext.tasks.Loop.error`"
+msgid ":meth:`sekai_py.ext.tasks.Loop.error`"
+msgstr ":meth:`sekai_py.ext.tasks.Loop.error`"
 
 #: ../../migrating.rst:968
-msgid ":meth:`discord.ext.commands.Bot.on_command_error`"
-msgstr ":meth:`discord.ext.commands.Bot.on_command_error`"
+msgid ":meth:`sekai_py.ext.commands.Bot.on_command_error`"
+msgstr ":meth:`sekai_py.ext.commands.Bot.on_command_error`"
 
 #: ../../migrating.rst:969
 msgid ":meth:`VoiceClient.play`"

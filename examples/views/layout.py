@@ -1,16 +1,16 @@
 # This example requires the 'message_content' privileged intent to function.
 
-from discord.ext import commands
+from sekai_py.ext import commands
 
-import discord
+import sekai_py
 
 
 class Bot(commands.Bot):
     # Suppress error on the User attribute being None since it fills up later
-    user: discord.ClientUser
+    user: sekai_py.ClientUser
 
     def __init__(self):
-        intents = discord.Intents.default()
+        intents = sekai_py.Intents.default()
         intents.message_content = True
 
         super().__init__(command_prefix=commands.when_mentioned_or('$'), intents=intents)
@@ -21,20 +21,20 @@ class Bot(commands.Bot):
 
 
 # Define a LayoutView, which will allow us to add v2 components to it.
-class Layout(discord.ui.LayoutView):
+class Layout(sekai_py.ui.LayoutView):
     # you can add any top-level component (ui.ActionRow, ui.Section, ui.Container, ui.File, etc.) here
 
-    action_row = discord.ui.ActionRow()
+    action_row = sekai_py.ui.ActionRow()
 
     @action_row.button(label='Click Me!')
-    async def action_row_button(self, interaction: discord.Interaction, button: discord.ui.Button):
+    async def action_row_button(self, interaction: sekai_py.Interaction, button: sekai_py.ui.Button):
         await interaction.response.send_message('Hi!', ephemeral=True)
 
-    container = discord.ui.Container(
-        discord.ui.TextDisplay(
+    container = sekai_py.ui.Container(
+        sekai_py.ui.TextDisplay(
             'Click the above button to receive a **very special** message!',
         ),
-        accent_colour=discord.Colour.blurple(),
+        accent_colour=sekai_py.Colour.blurple(),
     )
 
 

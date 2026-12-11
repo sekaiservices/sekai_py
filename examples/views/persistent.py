@@ -1,8 +1,8 @@
 # This example requires the 'message_content' privileged intent to function.
 from __future__ import annotations
 
-from discord.ext import commands
-import discord
+from sekai_py.ext import commands
+import sekai_py
 import re
 
 
@@ -14,20 +14,20 @@ import re
 # prevent conflicts with other buttons the bot sends.
 # For this example the custom_id is prefixed with the name of the bot.
 # Note that custom_ids can only be up to 100 characters long.
-class PersistentView(discord.ui.View):
+class PersistentView(sekai_py.ui.View):
     def __init__(self):
         super().__init__(timeout=None)
 
-    @discord.ui.button(label='Green', style=discord.ButtonStyle.green, custom_id='persistent_view:green')
-    async def green(self, interaction: discord.Interaction, button: discord.ui.Button):
+    @sekai_py.ui.button(label='Green', style=sekai_py.ButtonStyle.green, custom_id='persistent_view:green')
+    async def green(self, interaction: sekai_py.Interaction, button: sekai_py.ui.Button):
         await interaction.response.send_message('This is green.', ephemeral=True)
 
-    @discord.ui.button(label='Red', style=discord.ButtonStyle.red, custom_id='persistent_view:red')
-    async def red(self, interaction: discord.Interaction, button: discord.ui.Button):
+    @sekai_py.ui.button(label='Red', style=sekai_py.ButtonStyle.red, custom_id='persistent_view:red')
+    async def red(self, interaction: sekai_py.Interaction, button: sekai_py.ui.Button):
         await interaction.response.send_message('This is red.', ephemeral=True)
 
-    @discord.ui.button(label='Grey', style=discord.ButtonStyle.grey, custom_id='persistent_view:grey')
-    async def grey(self, interaction: discord.Interaction, button: discord.ui.Button):
+    @sekai_py.ui.button(label='Grey', style=sekai_py.ButtonStyle.grey, custom_id='persistent_view:grey')
+    async def grey(self, interaction: sekai_py.Interaction, button: sekai_py.ui.Button):
         await interaction.response.send_message('This is grey.', ephemeral=True)
 
 
@@ -37,12 +37,12 @@ class PersistentView(discord.ui.View):
 # For this example, the `template` class parameter is used to give the library a regular
 # expression to parse the custom_id with.
 # These custom IDs will be in the form of e.g. `button:user:80088516616269824`.
-class DynamicButton(discord.ui.DynamicItem[discord.ui.Button], template=r'button:user:(?P<id>[0-9]+)'):
+class DynamicButton(sekai_py.ui.DynamicItem[sekai_py.ui.Button], template=r'button:user:(?P<id>[0-9]+)'):
     def __init__(self, user_id: int) -> None:
         super().__init__(
-            discord.ui.Button(
+            sekai_py.ui.Button(
                 label='Do Thing',
-                style=discord.ButtonStyle.blurple,
+                style=sekai_py.ButtonStyle.blurple,
                 custom_id=f'button:user:{user_id}',
                 emoji='\N{THUMBS UP SIGN}',
             )
@@ -51,24 +51,24 @@ class DynamicButton(discord.ui.DynamicItem[discord.ui.Button], template=r'button
 
     # This is called when the button is clicked and the custom_id matches the template.
     @classmethod
-    async def from_custom_id(cls, interaction: discord.Interaction, item: discord.ui.Button, match: re.Match[str], /):
+    async def from_custom_id(cls, interaction: sekai_py.Interaction, item: sekai_py.ui.Button, match: re.Match[str], /):
         user_id = int(match['id'])
         return cls(user_id)
 
-    async def interaction_check(self, interaction: discord.Interaction) -> bool:
+    async def interaction_check(self, interaction: sekai_py.Interaction) -> bool:
         # Only allow the user who created the button to interact with it.
         return interaction.user.id == self.user_id
 
-    async def callback(self, interaction: discord.Interaction) -> None:
+    async def callback(self, interaction: sekai_py.Interaction) -> None:
         await interaction.response.send_message('This is your very own button!', ephemeral=True)
 
 
 class PersistentViewBot(commands.Bot):
     # Suppress error on the User attribute being None since it fills up later
-    user: discord.ClientUser
+    user: sekai_py.ClientUser
 
     def __init__(self):
-        intents = discord.Intents.default()
+        intents = sekai_py.Intents.default()
         intents.message_content = True
 
         super().__init__(command_prefix=commands.when_mentioned_or('$'), intents=intents)
@@ -106,7 +106,7 @@ async def prepare(ctx: commands.Context):
 async def dynamic_button(ctx: commands.Context):
     """Starts a dynamic button."""
 
-    view = discord.ui.View(timeout=None)
+    view = sekai_py.ui.View(timeout=None)
     view.add_item(DynamicButton(ctx.author.id))
     await ctx.send('Here is your very own button!', view=view)
 

@@ -1,4 +1,4 @@
-.. currentmodule:: discord
+.. currentmodule:: sekai_py
 
 .. |commands| replace:: [:ref:`ext.commands <discord_ext_commands>`]
 .. |tasks| replace:: [:ref:`ext.tasks <discord_ext_tasks>`]
@@ -25,7 +25,7 @@ Bug Fixes
 Miscellaneous
 ~~~~~~~~~~~~~~
 
-- Show ``davey`` dependency output in ``python -m discord --version`` to debug DAVE issues
+- Show ``davey`` dependency output in ``python -m sekai_py --version`` to debug DAVE issues
 - Raise an error and warn when ``davey`` is not installed and using voice
 - Change how views are bound to the internal cache when using interactions
 
@@ -174,10 +174,10 @@ New Features
         - :class:`Container` corresponds to  :class:`ui.Container`
         - :class:`ActionRow` corresponds to  :class:`ui.ActionRow`
 
-- Add support for the first phase for :class:`discord.ui.Modal` improvements.
-    - This allows :class:`discord.ui.Select` within modals
-    - This also allows :class:`discord.ui.Label` for better control of the forms within modals.
-    - This changes :attr:`discord.ui.TextInput.label` to be optional and is deprecated over :class:`discord.ui.Label`.
+- Add support for the first phase for :class:`sekai_py.ui.Modal` improvements.
+    - This allows :class:`sekai_py.ui.Select` within modals
+    - This also allows :class:`sekai_py.ui.Label` for better control of the forms within modals.
+    - This changes :attr:`sekai_py.ui.TextInput.label` to be optional and is deprecated over :class:`sekai_py.ui.Label`.
     - As of this writing, this Discord update is not available to users yet.
 
 - Add support for guild tags (also known as primary guilds) (:issue:`10211`)
@@ -358,7 +358,7 @@ New Features
 - Add :attr:`Attachment.title` (:issue:`9904`)
 - Add :attr:`Member.guild_banner` and :attr:`Member.display_banner`
 - Re-add ``connector`` parameter that was removed during v2.0 (:issue:`9900`)
-- |commands| Add :class:`~discord.ext.commands.SoundboardSoundConverter` (:issue:`9973`)
+- |commands| Add :class:`~sekai_py.ext.commands.SoundboardSoundConverter` (:issue:`9973`)
 
 Bug Fixes
 ~~~~~~~~~~
@@ -389,7 +389,7 @@ Bug Fixes
 - |commands| Fix issue with category cooldowns outside of guild channels (:issue:`9959`)
 - |commands| Fix :meth:`Context.defer <ext.commands.Context.defer>` unconditionally deferring
 - |commands| Fix callable FlagConverter defaults on hybrid commands not being called (:issue:`10037`)
-- |commands| Unwrap :class:`~discord.ext.commands.Parameter` if given as default to :func:`~ext.commands.parameter` (:issue:`9977`)
+- |commands| Unwrap :class:`~sekai_py.ext.commands.Parameter` if given as default to :func:`~ext.commands.parameter` (:issue:`9977`)
 - |commands| Fix fallback behaviour not being respected when calling replace for :class:`~.ext.commands.Parameter` (:issue:`10076`, :issue:`10077`)
 - |commands| Respect ``enabled`` keyword argument for hybrid app commands (:issue:`10001`)
 
@@ -737,7 +737,7 @@ New Features
     - This is queryable via :attr:`MessageFlags.suppress_notifications`
 
 - Implement :class:`abc.Messageable` for :class:`StageChannel` (:issue:`9248`)
-- Add setter for :attr:`discord.ui.ChannelSelect.channel_types` (:issue:`9068`)
+- Add setter for :attr:`sekai_py.ui.ChannelSelect.channel_types` (:issue:`9068`)
 - Add support for custom messages in automod via :attr:`AutoModRuleAction.custom_message` (:issue:`9267`)
 - Add :meth:`ForumChannel.get_thread` (:issue:`9106`)
 - Add :attr:`StageChannel.slowmode_delay` and :attr:`VoiceChannel.slowmode_delay` (:issue:`9111`)
@@ -801,7 +801,7 @@ Miscellaneous
 - Force enable colour logging for the default logging handler when run under Docker.
 - Add various overloads for :meth:`Client.wait_for` to aid in static analysis (:issue:`9184`)
 - :class:`Interaction` can now optionally take a generic parameter, ``ClientT`` to represent the type for :attr:`Interaction.client`
-- |commands| Respect :attr:`~ext.commands.Command.ignore_extra` for :class:`~discord.ext.commands.FlagConverter` keyword-only parameters
+- |commands| Respect :attr:`~ext.commands.Command.ignore_extra` for :class:`~sekai_py.ext.commands.FlagConverter` keyword-only parameters
 - |commands| Change :attr:`Paginator.pages <ext.commands.Paginator.pages>` to not prematurely close (:issue:`9257`)
 
 .. _vp2p1p1:
@@ -832,8 +832,8 @@ New Features
     - See :meth:`Thread.edit` and :meth:`ForumChannel.edit` for modifying tags and their usage.
 
 - Add support for new select types (:issue:`9013`, :issue:`9003`).
-    - These are split into separate classes, :class:`~discord.ui.ChannelSelect`, :class:`~discord.ui.RoleSelect`, :class:`~discord.ui.UserSelect`, :class:`~discord.ui.MentionableSelect`.
-    - The decorator still uses a single function, :meth:`~discord.ui.select`. Changing the select type is done by the ``cls`` keyword parameter.
+    - These are split into separate classes, :class:`~sekai_py.ui.ChannelSelect`, :class:`~sekai_py.ui.RoleSelect`, :class:`~sekai_py.ui.UserSelect`, :class:`~sekai_py.ui.MentionableSelect`.
+    - The decorator still uses a single function, :meth:`~sekai_py.ui.select`. Changing the select type is done by the ``cls`` keyword parameter.
 
 - Add support for toggling discoverable and invites_disabled features in :meth:`Guild.edit` (:issue:`8390`).
 - Add :meth:`Interaction.translate` helper method (:issue:`8425`).
@@ -841,11 +841,11 @@ New Features
 - Add :attr:`ApplicationFlags.active`, :attr:`UserFlags.active_developer`, and :attr:`PublicUserFlags.active_developer`.
 - Add ``delete_after`` to :meth:`InteractionResponse.send_message` (:issue:`9022`).
 - Add support for :attr:`AutoModTrigger.regex_patterns`.
-- |commands| Add :attr:`GroupCog.group_extras <discord.ext.commands.GroupCog.group_extras>` to set :attr:`app_commands.Group.extras` (:issue:`8405`).
+- |commands| Add :attr:`GroupCog.group_extras <sekai_py.ext.commands.GroupCog.group_extras>` to set :attr:`app_commands.Group.extras` (:issue:`8405`).
 - |commands| Add support for NumPy style docstrings for regular commands to set parameter descriptions.
-- |commands| Allow :class:`~discord.ext.commands.Greedy` to potentially maintain state between calls.
-- |commands| Add :meth:`Cog.has_app_command_error_handler <discord.ext.commands.Cog.has_app_command_error_handler>` (:issue:`8991`).
-- |commands| Allow ``delete_after`` in :meth:`Context.send <discord.ext.commands.Context.send>` on ephemeral messages (:issue:`9021`).
+- |commands| Allow :class:`~sekai_py.ext.commands.Greedy` to potentially maintain state between calls.
+- |commands| Add :meth:`Cog.has_app_command_error_handler <sekai_py.ext.commands.Cog.has_app_command_error_handler>` (:issue:`8991`).
+- |commands| Allow ``delete_after`` in :meth:`Context.send <sekai_py.ext.commands.Context.send>` on ephemeral messages (:issue:`9021`).
 
 Bug Fixes
 ~~~~~~~~~
@@ -859,8 +859,8 @@ Bug Fixes
 - Fix :meth:`app_commands.CommandTree.on_error` still being called when a bound error handler is set.
 - Fix thread permissions being set to ``True`` in :meth:`DMChannel.permissions_for` (:issue:`8965`).
 - Fix ``on_scheduled_event_delete`` occasionally dispatching with too many parameters (:issue:`9019`).
-- |commands| Fix :meth:`Context.from_interaction <discord.ext.commands.Context.from_interaction>` ignoring :attr:`~discord.ext.commands.Context.command_failed`.
-- |commands| Fix :class:`~discord.ext.commands.Range` to allow 3.10 Union syntax (:issue:`8446`).
+- |commands| Fix :meth:`Context.from_interaction <sekai_py.ext.commands.Context.from_interaction>` ignoring :attr:`~sekai_py.ext.commands.Context.command_failed`.
+- |commands| Fix :class:`~sekai_py.ext.commands.Range` to allow 3.10 Union syntax (:issue:`8446`).
 - |commands| Fix ``before_invoke`` not triggering for fallback commands in a hybrid group command (:issue:`8461`, :issue:`8462`).
 
 Miscellaneous
@@ -886,7 +886,7 @@ Bug Fixes
 - Fix library callbacks triggering a type checking error if the parameter names were different.
     - This required a change in the :ref:`version_guarantees`
 
-- |commands| Fix Python 3.10 union types not working with :class:`commands.Greedy <discord.ext.commands.Greedy>`.
+- |commands| Fix Python 3.10 union types not working with :class:`commands.Greedy <sekai_py.ext.commands.Greedy>`.
 
 .. _vp2p0p0:
 
@@ -997,7 +997,7 @@ Bug Fixes
 - Fix ``__str__`` magic method raising when a :class:`Guild` is unavailable.
 - Fix potential :exc:`AttributeError` when accessing :attr:`VoiceChannel.members` (:issue:`6602`)
 - :class:`Embed` constructor parameters now implicitly convert to :class:`str` (:issue:`6574`)
-- Ensure ``discord`` package is only run if executed as a script (:issue:`6483`)
+- Ensure ``sekai_py`` package is only run if executed as a script (:issue:`6483`)
 - |commands| Fix irrelevant commands potentially being unloaded during cog unload due to failure.
 - |commands| Fix attribute errors when setting a cog to :class:`~.ext.commands.HelpCommand` (:issue:`5154`)
 - |commands| Fix :attr:`Context.invoked_with <ext.commands.Context.invoked_with>` being improperly reassigned during a :meth:`~ext.commands.Context.reinvoke` (:issue:`6451`, :issue:`6462`)
@@ -1010,7 +1010,7 @@ Miscellaneous
 
 - User endpoints and all userbot related functionality has been deprecated and will be removed in the next major version of the library.
 - :class:`Permission` class methods were updated to match the UI of the Discord client (:issue:`6476`)
-- ``_`` and ``-`` characters are now stripped when making a new cog using the ``discord`` package (:issue:`6313`)
+- ``_`` and ``-`` characters are now stripped when making a new cog using the ``sekai_py`` package (:issue:`6313`)
 
 .. _vp1p6p0:
 
@@ -1106,7 +1106,7 @@ Miscellaneous
 
 - Members are now loaded during ``GUILD_MEMBER_UPDATE`` events if :attr:`MemberCacheFlags.joined` is set. (:issue:`5930`)
 - |commands| :class:`MemberConverter <ext.commands.MemberConverter>` now properly lazily fetches members if not available from cache.
-    - This is the same as having ``discord.Member`` as the type-hint.
+    - This is the same as having ``sekai_py.Member`` as the type-hint.
 - :meth:`Guild.chunk` now allows concurrent calls without spamming the gateway with requests.
 
 .. _vp1p5p0:
@@ -1407,7 +1407,7 @@ New Features
 - Add :attr:`VoiceRegion.europe` and :attr:`VoiceRegion.dubai`. (:issue:`2358`, :issue:`2490`)
 - Add :meth:`TextChannel.follow` to follow a news channel. (:issue:`2367`)
 - Add :attr:`Permissions.view_guild_insights` permission. (:issue:`2415`)
-- Add support for new audit log types. See :ref:`discord-api-audit-logs` for more information. (:issue:`2427`)
+- Add support for new audit log types. See :ref:`sekai_py-api-audit-logs` for more information. (:issue:`2427`)
     - Note that integration support is not finalized.
 
 - Add :attr:`Webhook.type` to query the type of webhook (:class:`WebhookType`). (:issue:`2441`)
@@ -1649,7 +1649,7 @@ New Features
 - Add :meth:`Attachment.read` to fetch the bytes content of an attachment (:issue:`2118`)
 - Add support for voice kicking by passing ``None`` to :meth:`Member.move_to`.
 
-``discord.ext.commands``
+``sekai_py.ext.commands``
 ++++++++++++++++++++++++++
 
 - Add new :func:`~.commands.dm_only` check.
@@ -1670,7 +1670,7 @@ Bug Fixes
 - Fix bug where updating your own user did not update your member instances.
 - Tighten constraints of ``__eq__`` in :class:`Spotify` objects (:issue:`2113`, :issue:`2117`)
 
-``discord.ext.commands``
+``sekai_py.ext.commands``
 ++++++++++++++++++++++++++
 
 - Fix lambda converters in a non-module context (e.g. ``eval``).
@@ -1685,11 +1685,11 @@ Miscellaneous
 ~~~~~~~~~~~~~~~
 
 - Improve the performance of internal enum creation in the library by about 5x.
-- Make the output of ``python -m discord --version`` a bit more useful.
+- Make the output of ``python -m sekai_py --version`` a bit more useful.
 - The loop cleanup facility has been rewritten again.
 - The signal handling in :meth:`Client.run` has been removed.
 
-``discord.ext.commands``
+``sekai_py.ext.commands``
 ++++++++++++++++++++++++++
 
 - Custom exception classes are now used for all default checks in the library (:issue:`2101`)
@@ -2027,7 +2027,7 @@ New Features
 - Added :data:`version_info` named tuple to check version info of the library.
 - Login credentials are now cached to have a faster login experience. You can disable this by passing in ``cache_auth=False``
   when constructing a :class:`Client`.
-- New utility function, :func:`discord.utils.get` to simplify retrieval of items based on attributes.
+- New utility function, :func:`sekai_py.utils.get` to simplify retrieval of items based on attributes.
 - All data classes now support ``!=``, ``==``, ``hash(obj)`` and ``str(obj)``.
 - Added :meth:`Client.get_bans` to get banned members from a server.
 - Added :meth:`Client.invites_from` to get currently active invites in a server.
@@ -2037,7 +2037,7 @@ New Features
 - Added a way to remove the messages of the user that just got banned in :meth:`Client.ban`.
 - Added :meth:`Client.wait_until_ready` to facilitate easy creation of tasks that require the client cache to be ready.
 - Added :meth:`Client.wait_until_login` to facilitate easy creation of tasks that require the client to be logged in.
-- Add :class:`discord.Game` to represent any game with custom text to send to :meth:`Client.change_status`.
+- Add :class:`sekai_py.Game` to represent any game with custom text to send to :meth:`Client.change_status`.
 - Add :attr:`Message.nonce` attribute.
 - Add :meth:`Member.permissions_in` as another way of doing :meth:`Channel.permissions_for`.
 - Add :meth:`Client.move_member` to move a member to another voice channel.
@@ -2063,10 +2063,10 @@ Bug Fixes
 - Fix bug where guilds being updated did not edit the items in cache.
 - Fix bug where ``member.roles`` were empty upon joining instead of having the ``@everyone`` role.
 - Fix bug where :meth:`Role.is_everyone` was not being set properly when the role was being edited.
-- :meth:`Client.logs_from` now handles cases where limit > 100 to sidestep the discord API limitation.
+- :meth:`Client.logs_from` now handles cases where limit > 100 to sidestep the sekai_py API limitation.
 - Fix bug where a role being deleted would trigger a ``ValueError``.
 - Fix bug where :meth:`Permissions.kick_members` and :meth:`Permissions.ban_members` were flipped.
-- Mentions are now triggered normally. This was changed due to the way discord handles it internally.
+- Mentions are now triggered normally. This was changed due to the way sekai_py handles it internally.
 - Fix issue when a :class:`Message` would attempt to upgrade a :attr:`Message.server` when the channel is
   a :class:`Object`.
 - Unavailable servers were not being added into cache, this has been corrected.

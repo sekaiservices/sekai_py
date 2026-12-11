@@ -34,8 +34,8 @@ msgid "What intents are needed?"
 msgstr "どのインテントが必要でしょうか？"
 
 #: ../../intents.rst:17
-msgid "The intents that are necessary for your bot can only be dictated by yourself. Each attribute in the :class:`Intents` class documents what :ref:`events <discord-api-events>` it corresponds to and what kind of cache it enables."
-msgstr "あなたのBotに必要なインテントは、あなたにしかわかりません。 :class:`Intents` クラスのドキュメントの各属性欄には、どの :ref:`events <discord-api-events>` に対応し、どのようなキャッシュを有効化するのか記述されています。"
+msgid "The intents that are necessary for your bot can only be dictated by yourself. Each attribute in the :class:`Intents` class documents what :ref:`events <sekai_py-api-events>` it corresponds to and what kind of cache it enables."
+msgstr "あなたのBotに必要なインテントは、あなたにしかわかりません。 :class:`Intents` クラスのドキュメントの各属性欄には、どの :ref:`events <sekai_py-api-events>` に対応し、どのようなキャッシュを有効化するのか記述されています。"
 
 #: ../../intents.rst:19
 msgid "For example, if you want a bot that functions without spammy events like presences or typing then we could do the following:"

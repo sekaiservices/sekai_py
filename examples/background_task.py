@@ -1,11 +1,11 @@
-from discord.ext import tasks
+from sekai_py.ext import tasks
 
-import discord
+import sekai_py
 
 
-class MyClient(discord.Client):
+class MyClient(sekai_py.Client):
     # Suppress error on the User attribute being None since it fills up later
-    user: discord.ClientUser
+    user: sekai_py.ClientUser
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -25,7 +25,7 @@ class MyClient(discord.Client):
     async def my_background_task(self):
         channel = self.get_channel(1234567)  # channel ID goes here
         # Tell the type checker that this is a messageable channel
-        assert isinstance(channel, discord.abc.Messageable)
+        assert isinstance(channel, sekai_py.abc.Messageable)
 
         self.counter += 1
         await channel.send(str(self.counter))
@@ -35,5 +35,5 @@ class MyClient(discord.Client):
         await self.wait_until_ready()  # wait until the bot logs in
 
 
-client = MyClient(intents=discord.Intents.default())
+client = MyClient(intents=sekai_py.Intents.default())
 client.run('token')

@@ -93,7 +93,7 @@ copyright = '2015-present, Rapptz'
 # The short X.Y version.
 
 version = ''
-with open('../discord/__init__.py') as f:
+with open('../sekai_py/__init__.py') as f:
     version = re.search(r'^__version__\s*=\s*[\'"]([^\'"]*)[\'"]', f.read(), re.MULTILINE).group(1)
 
 # The full version, including alpha/beta/rc tags.
@@ -181,13 +181,13 @@ html_theme = 'basic'
 html_context = {
   'discord_invite': 'https://discord.gg/r3sSKJJ',
   'discord_extensions': [
-    ('discord.ext.commands', 'ext/commands'),
-    ('discord.ext.tasks', 'ext/tasks'),
+    ('sekai_py.ext.commands', 'ext/commands'),
+    ('sekai_py.ext.tasks', 'ext/tasks'),
   ],
 }
 
 resource_links = {
-  'discord': 'https://discord.gg/r3sSKJJ',
+  'sekai_py': 'https://discord.gg/r3sSKJJ',
   'issues': 'https://github.com/Rapptz/discord.py/issues',
   'discussions': 'https://github.com/Rapptz/discord.py/discussions',
   'examples': f'https://github.com/Rapptz/discord.py/tree/{branch}/examples',
@@ -291,7 +291,7 @@ html_js_files = [
 ]
 
 # Output file base name for HTML help builder.
-htmlhelp_basename = 'discord.pydoc'
+htmlhelp_basename = 'sekai_py.pydoc'
 
 # -- Options for LaTeX output ---------------------------------------------
 
@@ -378,4 +378,4 @@ def setup(app):
   if app.config.language == 'ja':
     app.config.intersphinx_mapping['py'] = ('https://docs.python.org/ja/3', None)
     app.config.html_context['discord_invite'] = 'https://discord.gg/nXzj3dg'
-    app.config.resource_links['discord'] = 'https://discord.gg/nXzj3dg'
+    app.config.resource_links['sekai_py'] = 'https://discord.gg/nXzj3dg'

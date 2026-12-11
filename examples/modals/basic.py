@@ -1,25 +1,25 @@
-import discord
-from discord import app_commands
+import sekai_py
+from sekai_py import app_commands
 
 import traceback
 
 # The guild in which this slash command will be registered.
 # It is recommended to have a test guild to separate from your "production" bot
-TEST_GUILD = discord.Object(0)
+TEST_GUILD = sekai_py.Object(0)
 
 
-class MyClient(discord.Client):
+class MyClient(sekai_py.Client):
     # Suppress error on the User attribute being None since it fills up later
-    user: discord.ClientUser
+    user: sekai_py.ClientUser
 
     def __init__(self) -> None:
-        # Just default intents and a `discord.Client` instance
+        # Just default intents and a `sekai_py.Client` instance
         # We don't need a `commands.Bot` instance because we are not
         # creating text-based commands.
-        intents = discord.Intents.default()
+        intents = sekai_py.Intents.default()
         super().__init__(intents=intents)
 
-        # We need an `discord.app_commands.CommandTree` instance
+        # We need an `sekai_py.app_commands.CommandTree` instance
         # to register application commands (slash commands in this case)
         self.tree = app_commands.CommandTree(self)
 
@@ -32,15 +32,15 @@ class MyClient(discord.Client):
         await self.tree.sync(guild=TEST_GUILD)
 
 
-class Feedback(discord.ui.Modal, title='Feedback'):
-    # Our modal classes MUST subclass `discord.ui.Modal`,
+class Feedback(sekai_py.ui.Modal, title='Feedback'):
+    # Our modal classes MUST subclass `sekai_py.ui.Modal`,
     # but the title can be whatever you want.
 
     # This will be a short input, where the user can enter their name
     # It will also have a placeholder, as denoted by the `placeholder` kwarg.
     # By default, it is required and is a short-style input which is exactly
     # what we want.
-    name = discord.ui.TextInput(
+    name = sekai_py.ui.TextInput(
         label='Name',
         placeholder='Your name here...',
     )
@@ -49,18 +49,18 @@ class Feedback(discord.ui.Modal, title='Feedback'):
     # Unlike the name, it is not required. If filled out, however, it will
     # only accept a maximum of 300 characters, as denoted by the
     # `max_length=300` kwarg.
-    feedback = discord.ui.TextInput(
+    feedback = sekai_py.ui.TextInput(
         label='What do you think of this new feature?',
-        style=discord.TextStyle.long,
+        style=sekai_py.TextStyle.long,
         placeholder='Type your feedback here...',
         required=False,
         max_length=300,
     )
 
-    async def on_submit(self, interaction: discord.Interaction):
+    async def on_submit(self, interaction: sekai_py.Interaction):
         await interaction.response.send_message(f'Thanks for your feedback, {self.name.value}!', ephemeral=True)
 
-    async def on_error(self, interaction: discord.Interaction, error: Exception) -> None:
+    async def on_error(self, interaction: sekai_py.Interaction, error: Exception) -> None:
         await interaction.response.send_message('Oops! Something went wrong.', ephemeral=True)
 
         # Make sure we know what the error actually is
@@ -71,7 +71,7 @@ client = MyClient()
 
 
 @client.tree.command(guild=TEST_GUILD, description='Submit feedback')
-async def feedback(interaction: discord.Interaction):
+async def feedback(interaction: sekai_py.Interaction):
     # Send the modal with an instance of our `Feedback` class
     # Since modals require an interaction, they cannot be done as a response to a text command.
     # They can only be done as a response to either an application command or a button press.

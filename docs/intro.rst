@@ -1,6 +1,6 @@
 :orphan:
 
-.. currentmodule:: discord
+.. currentmodule:: sekai_py
 
 .. _intro:
 
@@ -96,7 +96,7 @@ Congratulations. You now have a virtual environment all set up.
 Basic Concepts
 ---------------
 
-discord.py revolves around the concept of :ref:`events <discord-api-events>`.
+discord.py revolves around the concept of :ref:`events <sekai_py-api-events>`.
 An event is something you listen to and then respond to. For example, when a message
 happens, you will receive an event about it that you can respond to.
 
@@ -106,16 +106,16 @@ A quick example to showcase how events work:
 
     # This example requires the 'message_content' intent.
 
-    import discord
+    import sekai_py
 
-    class MyClient(discord.Client):
+    class MyClient(sekai_py.Client):
         async def on_ready(self):
             print(f'Logged on as {self.user}!')
 
         async def on_message(self, message):
             print(f'Message from {message.author}: {message.content}')
 
-    intents = discord.Intents.default()
+    intents = sekai_py.Intents.default()
     intents.message_content = True
 
     client = MyClient(intents=intents)

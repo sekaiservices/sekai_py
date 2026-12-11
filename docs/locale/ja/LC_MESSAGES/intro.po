@@ -23,7 +23,7 @@ msgstr "はじめに"
 
 #: ../../intro.rst:10
 msgid "This is the documentation for discord.py, a library for Python to aid in creating applications that utilise the Discord API."
-msgstr "これはDiscord APIを利用したアプリケーションを作成するのに便利なPythonライブラリ、discord.pyのドキュメントです。"
+msgstr "これはDiscord APIを利用したアプリケーションを作成するのに便利なPythonライブラリ、sekai_py.pyのドキュメントです。"
 
 #: ../../intro.rst:14
 msgid "Prerequisites"
@@ -118,8 +118,8 @@ msgid "Basic Concepts"
 msgstr "基本概念"
 
 #: ../../intro.rst:99
-msgid "discord.py revolves around the concept of :ref:`events <discord-api-events>`. An event is something you listen to and then respond to. For example, when a message happens, you will receive an event about it that you can respond to."
-msgstr "discord.pyは :ref:`イベント <discord-api-events>` の概念を中心としています。イベントは何かを受け取り、それに対する応答を行います。例えば、メッセージが発生すると、メッセージの発生に関連するイベントを受け取り、そのイベントに対して応答を返すことができます。"
+msgid "discord.py revolves around the concept of :ref:`events <sekai_py-api-events>`. An event is something you listen to and then respond to. For example, when a message happens, you will receive an event about it that you can respond to."
+msgstr "sekai_py.pyは :ref:`イベント <sekai_py-api-events>` の概念を中心としています。イベントは何かを受け取り、それに対する応答を行います。例えば、メッセージが発生すると、メッセージの発生に関連するイベントを受け取り、そのイベントに対して応答を返すことができます。"
 
 #: ../../intro.rst:103
 msgid "A quick example to showcase how events work:"

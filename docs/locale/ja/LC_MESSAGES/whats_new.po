@@ -370,8 +370,8 @@ msgid "Implement :class:`abc.Messageable` for :class:`StageChannel` (:issue:`924
 msgstr ":class:`StageChannel` が :class:`abc.Messageable` を実装するようにしました。 (:issue:`9248`)"
 
 #: ../../whats_new.rst:156
-msgid "Add setter for :attr:`discord.ui.ChannelSelect.channel_types` (:issue:`9068`)"
-msgstr ":attr:`discord.ui.ChannelSelect.channel_types` のセッターを追加しました。 (:issue:`9068`)"
+msgid "Add setter for :attr:`sekai_py.ui.ChannelSelect.channel_types` (:issue:`9068`)"
+msgstr ":attr:`sekai_py.ui.ChannelSelect.channel_types` のセッターを追加しました。 (:issue:`9068`)"
 
 #: ../../whats_new.rst:157
 msgid "Add support for custom messages in automod via :attr:`AutoModRuleAction.custom_message` (:issue:`9267`)"
@@ -582,8 +582,8 @@ msgid ":class:`Interaction` can now optionally take a generic parameter, ``Clien
 msgstr ":class:`Interaction` は、オプションでジェネリックのパラメータ ``ClientT`` をとり、 :attr:`Interaction.client` の型を指定できるようになりました。"
 
 #: ../../whats_new.rst:220
-msgid "|commands| Respect :attr:`~ext.commands.Command.ignore_extra` for :class:`~discord.ext.commands.FlagConverter` keyword-only parameters"
-msgstr "|commands| :class:`~discord.ext.commands.FlagConverter` キーワードのみのパラメータでも、 :attr:`~ext.commands.Command.ignore_extra` に従うようにしました。"
+msgid "|commands| Respect :attr:`~ext.commands.Command.ignore_extra` for :class:`~sekai_py.ext.commands.FlagConverter` keyword-only parameters"
+msgstr "|commands| :class:`~sekai_py.ext.commands.FlagConverter` キーワードのみのパラメータでも、 :attr:`~ext.commands.Command.ignore_extra` に従うようにしました。"
 
 #: ../../whats_new.rst:221
 msgid "|commands| Change :attr:`Paginator.pages <ext.commands.Paginator.pages>` to not prematurely close (:issue:`9257`)"
@@ -638,12 +638,12 @@ msgid "Add support for new select types (:issue:`9013`, :issue:`9003`)."
 msgstr "新しい選択メニューの種類のサポートを追加しました。 (:issue:`9013`, :issue:`9003`)"
 
 #: ../../whats_new.rst:251
-msgid "These are split into separate classes, :class:`~discord.ui.ChannelSelect`, :class:`~discord.ui.RoleSelect`, :class:`~discord.ui.UserSelect`, :class:`~discord.ui.MentionableSelect`."
-msgstr "これらは、 :class:`~discord.ui.ChannelSelect` 、 :class:`~discord.ui.RoleSelect` 、 :class:`~discord.ui.UserSelect` 、 :class:`~discord.ui.MentionableSelect` に分割されています。"
+msgid "These are split into separate classes, :class:`~sekai_py.ui.ChannelSelect`, :class:`~sekai_py.ui.RoleSelect`, :class:`~sekai_py.ui.UserSelect`, :class:`~sekai_py.ui.MentionableSelect`."
+msgstr "これらは、 :class:`~sekai_py.ui.ChannelSelect` 、 :class:`~sekai_py.ui.RoleSelect` 、 :class:`~sekai_py.ui.UserSelect` 、 :class:`~sekai_py.ui.MentionableSelect` に分割されています。"
 
 #: ../../whats_new.rst:252
-msgid "The decorator still uses a single function, :meth:`~discord.ui.select`. Changing the select type is done by the ``cls`` keyword parameter."
-msgstr "デコレータはこれまで通り単一の関数 :meth:`~discord.ui.select` を使用しています。選択メニューの種類の変更は ``cls`` キーワード引数によって行われます。"
+msgid "The decorator still uses a single function, :meth:`~sekai_py.ui.select`. Changing the select type is done by the ``cls`` keyword parameter."
+msgstr "デコレータはこれまで通り単一の関数 :meth:`~sekai_py.ui.select` を使用しています。選択メニューの種類の変更は ``cls`` キーワード引数によって行われます。"
 
 #: ../../whats_new.rst:254
 msgid "Add support for toggling discoverable and invites_disabled features in :meth:`Guild.edit` (:issue:`8390`)."
@@ -670,24 +670,24 @@ msgid "Add support for :attr:`AutoModTrigger.regex_patterns`."
 msgstr ":attr:`AutoModTrigger.regex_patterns` のサポートを追加しました。"
 
 #: ../../whats_new.rst:260
-msgid "|commands| Add :attr:`GroupCog.group_extras <discord.ext.commands.GroupCog.group_extras>` to set :attr:`app_commands.Group.extras` (:issue:`8405`)."
-msgstr "|commands| :attr:`app_commands.Group.extras` を設定できる :attr:`GroupCog.group_extras <discord.ext.commands.GroupCog.group_extras>` を追加しました。 (:issue:`8405`)"
+msgid "|commands| Add :attr:`GroupCog.group_extras <sekai_py.ext.commands.GroupCog.group_extras>` to set :attr:`app_commands.Group.extras` (:issue:`8405`)."
+msgstr "|commands| :attr:`app_commands.Group.extras` を設定できる :attr:`GroupCog.group_extras <sekai_py.ext.commands.GroupCog.group_extras>` を追加しました。 (:issue:`8405`)"
 
 #: ../../whats_new.rst:261
 msgid "|commands| Add support for NumPy style docstrings for regular commands to set parameter descriptions."
 msgstr "|commands| 通常のコマンドでパラメータの説明を設定するのに NumPy スタイルの docstring が利用できるようになりました。"
 
 #: ../../whats_new.rst:262
-msgid "|commands| Allow :class:`~discord.ext.commands.Greedy` to potentially maintain state between calls."
-msgstr "|commands| :class:`~discord.ext.commands.Greedy` が呼び出し間で状態を維持できるようにしました。"
+msgid "|commands| Allow :class:`~sekai_py.ext.commands.Greedy` to potentially maintain state between calls."
+msgstr "|commands| :class:`~sekai_py.ext.commands.Greedy` が呼び出し間で状態を維持できるようにしました。"
 
 #: ../../whats_new.rst:263
-msgid "|commands| Add :meth:`Cog.has_app_command_error_handler <discord.ext.commands.Cog.has_app_command_error_handler>` (:issue:`8991`)."
-msgstr "|commands| :meth:`Cog.has_app_command_error_handler <discord.ext.commands.Cog.has_app_command_error_handler>` を追加しました。 (:issue:`8991`)"
+msgid "|commands| Add :meth:`Cog.has_app_command_error_handler <sekai_py.ext.commands.Cog.has_app_command_error_handler>` (:issue:`8991`)."
+msgstr "|commands| :meth:`Cog.has_app_command_error_handler <sekai_py.ext.commands.Cog.has_app_command_error_handler>` を追加しました。 (:issue:`8991`)"
 
 #: ../../whats_new.rst:264
-msgid "|commands| Allow ``delete_after`` in :meth:`Context.send <discord.ext.commands.Context.send>` on ephemeral messages (:issue:`9021`)."
-msgstr "|commands| :meth:`Context.send <discord.ext.commands.Context.send>` で ``delete_after`` が利用できるようになりました。 (:issue:`9021`)"
+msgid "|commands| Allow ``delete_after`` in :meth:`Context.send <sekai_py.ext.commands.Context.send>` on ephemeral messages (:issue:`9021`)."
+msgstr "|commands| :meth:`Context.send <sekai_py.ext.commands.Context.send>` で ``delete_after`` が利用できるようになりました。 (:issue:`9021`)"
 
 #: ../../whats_new.rst:269
 msgid "Fix an :exc:`KeyError` being raised when constructing :class:`app_commands.Group` with no module (:issue:`8411`)."
@@ -726,12 +726,12 @@ msgid "Fix ``on_scheduled_event_delete`` occasionally dispatching with too many 
 msgstr "``on_scheduled_event_delete`` に渡されるパラメータが多すぎる場合がある問題を修正しました。 (:issue:`9019`)"
 
 #: ../../whats_new.rst:278
-msgid "|commands| Fix :meth:`Context.from_interaction <discord.ext.commands.Context.from_interaction>` ignoring :attr:`~discord.ext.commands.Context.command_failed`."
-msgstr "|commands| :meth:`Context.from_interaction <discord.ext.commands.Context.from_interaction>` が :attr:`~discord.ext.commands.Context.command_failed` を無視する問題を修正しました。"
+msgid "|commands| Fix :meth:`Context.from_interaction <sekai_py.ext.commands.Context.from_interaction>` ignoring :attr:`~sekai_py.ext.commands.Context.command_failed`."
+msgstr "|commands| :meth:`Context.from_interaction <sekai_py.ext.commands.Context.from_interaction>` が :attr:`~sekai_py.ext.commands.Context.command_failed` を無視する問題を修正しました。"
 
 #: ../../whats_new.rst:279
-msgid "|commands| Fix :class:`~discord.ext.commands.Range` to allow 3.10 Union syntax (:issue:`8446`)."
-msgstr "|commands| :class:`~discord.ext.commands.Range` で 3.10 Union 構文が利用できるようになりました。 (:issue:`8446`)."
+msgid "|commands| Fix :class:`~sekai_py.ext.commands.Range` to allow 3.10 Union syntax (:issue:`8446`)."
+msgstr "|commands| :class:`~sekai_py.ext.commands.Range` で 3.10 Union 構文が利用できるようになりました。 (:issue:`8446`)."
 
 #: ../../whats_new.rst:280
 msgid "|commands| Fix ``before_invoke`` not triggering for fallback commands in a hybrid group command (:issue:`8461`, :issue:`8462`)."
@@ -782,8 +782,8 @@ msgid "This required a change in the :ref:`version_guarantees`"
 msgstr "これに伴い :ref:`version_guarantees` が改訂されました。"
 
 #: ../../whats_new.rst:305
-msgid "|commands| Fix Python 3.10 union types not working with :class:`commands.Greedy <discord.ext.commands.Greedy>`."
-msgstr "|commands| Python 3.10 のユニオン型が :class:`commands.Greedy <discord.ext.commands.Greedy>` で動作しない問題を修正しました。"
+msgid "|commands| Fix Python 3.10 union types not working with :class:`commands.Greedy <sekai_py.ext.commands.Greedy>`."
+msgstr "|commands| Python 3.10 のユニオン型が :class:`commands.Greedy <sekai_py.ext.commands.Greedy>` で動作しない問題を修正しました。"
 
 #: ../../whats_new.rst:310
 msgid "v2.0.0"
@@ -1030,8 +1030,8 @@ msgid ":class:`Embed` constructor parameters now implicitly convert to :class:`s
 msgstr ":class:`Embed` の初期化時に指定された引数は暗黙的に :class:`str` へ変換されるようになりました。 (:issue:`6574`)"
 
 #: ../../whats_new.rst:416
-msgid "Ensure ``discord`` package is only run if executed as a script (:issue:`6483`)"
-msgstr "``discord`` パッケージがスクリプトとして実行された場合のみ実行されるようになりました。 (:issue:`6483`)"
+msgid "Ensure ``sekai_py`` package is only run if executed as a script (:issue:`6483`)"
+msgstr "``sekai_py`` パッケージがスクリプトとして実行された場合のみ実行されるようになりました。 (:issue:`6483`)"
 
 #: ../../whats_new.rst:417
 msgid "|commands| Fix irrelevant commands potentially being unloaded during cog unload due to failure."
@@ -1066,8 +1066,8 @@ msgid ":class:`Permission` class methods were updated to match the UI of the Dis
 msgstr ":class:`Permission` のクラスメソッドがDiscordクライアントのUIと一致するように更新されました。 (:issue:`6476`)"
 
 #: ../../whats_new.rst:429
-msgid "``_`` and ``-`` characters are now stripped when making a new cog using the ``discord`` package (:issue:`6313`)"
-msgstr "``_`` と ``-`` の文字が ``discord`` パッケージを使用して新しいコグを作成するときに取り除かれるようになりました。 (:issue:`6313`)"
+msgid "``_`` and ``-`` characters are now stripped when making a new cog using the ``sekai_py`` package (:issue:`6313`)"
+msgstr "``_`` と ``-`` の文字が ``sekai_py`` パッケージを使用して新しいコグを作成するときに取り除かれるようになりました。 (:issue:`6313`)"
 
 #: ../../whats_new.rst:434
 msgid "v1.6.0"
@@ -1331,8 +1331,8 @@ msgid "|commands| :class:`MemberConverter <ext.commands.MemberConverter>` now pr
 msgstr "|commands| :class:`MemberConverter <ext.commands.MemberConverter>` は、memberがキャッシュから利用できない場合に遅延ロードでmemberを取得するようになりました。"
 
 #: ../../whats_new.rst:525
-msgid "This is the same as having ``discord.Member`` as the type-hint."
-msgstr "これは ``discord.Member`` を型ヒントとして使うのと同じです。"
+msgid "This is the same as having ``sekai_py.Member`` as the type-hint."
+msgstr "これは ``sekai_py.Member`` を型ヒントとして使うのと同じです。"
 
 #: ../../whats_new.rst:526
 msgid ":meth:`Guild.chunk` now allows concurrent calls without spamming the gateway with requests."
@@ -2040,8 +2040,8 @@ msgid "Add :attr:`Permissions.view_guild_insights` permission. (:issue:`2415`)"
 msgstr ":attr:`Permissions.view_guild_insights` 権限を追加しました。 (:issue:`2415`)"
 
 #: ../../whats_new.rst:827
-msgid "Add support for new audit log types. See :ref:`discord-api-audit-logs` for more information. (:issue:`2427`)"
-msgstr "新しい監査ログタイプのサポートを追加しました。詳細については :ref:`discord-api-audit-logs` を参照してください。 (:issue:`2427`)"
+msgid "Add support for new audit log types. See :ref:`sekai_py-api-audit-logs` for more information. (:issue:`2427`)"
+msgstr "新しい監査ログタイプのサポートを追加しました。詳細については :ref:`sekai_py-api-audit-logs` を参照してください。 (:issue:`2427`)"
 
 #: ../../whats_new.rst:827
 msgid "Note that integration support is not finalized."
@@ -2642,8 +2642,8 @@ msgstr ":meth:`Member.move_to` に ``None`` を渡すことでボイスチャン
 #: ../../whats_new.rst:1069
 #: ../../whats_new.rst:1090
 #: ../../whats_new.rst:1109
-msgid "``discord.ext.commands``"
-msgstr "``discord.ext.commands``"
+msgid "``sekai_py.ext.commands``"
+msgstr "``sekai_py.ext.commands``"
 
 #: ../../whats_new.rst:1071
 msgid "Add new :func:`~.commands.dm_only` check."
@@ -2726,8 +2726,8 @@ msgid "Improve the performance of internal enum creation in the library by about
 msgstr "ライブラリ内での列挙型の作成が約5倍早くなりました。"
 
 #: ../../whats_new.rst:1104
-msgid "Make the output of ``python -m discord --version`` a bit more useful."
-msgstr "``python -m discord --version`` の出力を改善しました。"
+msgid "Make the output of ``python -m sekai_py --version`` a bit more useful."
+msgstr "``python -m sekai_py --version`` の出力を改善しました。"
 
 #: ../../whats_new.rst:1105
 msgid "The loop cleanup facility has been rewritten again."
@@ -3359,8 +3359,8 @@ msgid "Login credentials are now cached to have a faster login experience. You c
 msgstr "ログイン情報をキャッシュすることで、より高速にログインできるようになりました。これを無効にするには、 :class:`Client` を作成する際に ``cache_auth=False`` を渡します。"
 
 #: ../../whats_new.rst:1446
-msgid "New utility function, :func:`discord.utils.get` to simplify retrieval of items based on attributes."
-msgstr "新しいユーティリティ関数 :func:`discord.utils.get` は、属性に基づいたアイテムの取得を簡素化します。"
+msgid "New utility function, :func:`sekai_py.utils.get` to simplify retrieval of items based on attributes."
+msgstr "新しいユーティリティ関数 :func:`sekai_py.utils.get` は、属性に基づいたアイテムの取得を簡素化します。"
 
 #: ../../whats_new.rst:1447
 msgid "All data classes now support ``!=``, ``==``, ``hash(obj)`` and ``str(obj)``."
@@ -3399,8 +3399,8 @@ msgid "Added :meth:`Client.wait_until_login` to facilitate easy creation of task
 msgstr "クライアントのログインを必要とするタスクを簡単に作成できるように :meth:`Client.wait_until_login` を追加しました。"
 
 #: ../../whats_new.rst:1456
-msgid "Add :class:`discord.Game` to represent any game with custom text to send to :meth:`Client.change_status`."
-msgstr ":class:`Client.change_status` に送信する、カスタムテキストを含む任意のゲームを表す :meth:`discord.Game` を追加しました。"
+msgid "Add :class:`sekai_py.Game` to represent any game with custom text to send to :meth:`Client.change_status`."
+msgstr ":class:`Client.change_status` に送信する、カスタムテキストを含む任意のゲームを表す :meth:`sekai_py.Game` を追加しました。"
 
 #: ../../whats_new.rst:1457
 msgid "Add :attr:`Message.nonce` attribute."
@@ -3471,7 +3471,7 @@ msgid "Fix bug where :meth:`Role.is_everyone` was not being set properly when th
 msgstr "ロールが編集されたときに :meth:`Role.is_everyone` が正しく設定されていないバグを修正しました。"
 
 #: ../../whats_new.rst:1482
-msgid ":meth:`Client.logs_from` now handles cases where limit > 100 to sidestep the discord API limitation."
+msgid ":meth:`Client.logs_from` now handles cases where limit > 100 to sidestep the sekai_py API limitation."
 msgstr ":meth:`Client.logs_from` が、DiscordのAPI制限を避けるために制限 > 100を超える場合を処理するようになりました。"
 
 #: ../../whats_new.rst:1483
@@ -3483,7 +3483,7 @@ msgid "Fix bug where :meth:`Permissions.kick_members` and :meth:`Permissions.ban
 msgstr ":meth:`Permissions.kick_members` と :meth:`Permissions.ban_members` がひっくり返されたバグを修正しました。"
 
 #: ../../whats_new.rst:1485
-msgid "Mentions are now triggered normally. This was changed due to the way discord handles it internally."
+msgid "Mentions are now triggered normally. This was changed due to the way sekai_py handles it internally."
 msgstr "メンションが正常に発動されるようになりました。これは、Discordの内部処理の方法の変更によるものです。"
 
 #: ../../whats_new.rst:1486

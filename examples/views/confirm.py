@@ -1,15 +1,15 @@
 # This example requires the 'message_content' privileged intent to function.
 
-from discord.ext import commands
+from sekai_py.ext import commands
 
-import discord
+import sekai_py
 
 
 class Bot(commands.Bot):
-    user: discord.ClientUser
+    user: sekai_py.ClientUser
 
     def __init__(self):
-        intents = discord.Intents.default()
+        intents = sekai_py.Intents.default()
         intents.message_content = True
 
         super().__init__(command_prefix=commands.when_mentioned_or('$'), intents=intents)
@@ -20,7 +20,7 @@ class Bot(commands.Bot):
 
 
 # Define a simple View that gives us a confirmation menu
-class Confirm(discord.ui.View):
+class Confirm(sekai_py.ui.View):
     def __init__(self):
         super().__init__()
         self.value = None
@@ -28,15 +28,15 @@ class Confirm(discord.ui.View):
     # When the confirm button is pressed, set the inner value to `True` and
     # stop the View from listening to more input.
     # We also send the user an ephemeral message that we're confirming their choice.
-    @discord.ui.button(label='Confirm', style=discord.ButtonStyle.green)
-    async def confirm(self, interaction: discord.Interaction, button: discord.ui.Button):
+    @sekai_py.ui.button(label='Confirm', style=sekai_py.ButtonStyle.green)
+    async def confirm(self, interaction: sekai_py.Interaction, button: sekai_py.ui.Button):
         await interaction.response.send_message('Confirming', ephemeral=True)
         self.value = True
         self.stop()
 
     # This one is similar to the confirmation button except sets the inner value to `False`
-    @discord.ui.button(label='Cancel', style=discord.ButtonStyle.grey)
-    async def cancel(self, interaction: discord.Interaction, button: discord.ui.Button):
+    @sekai_py.ui.button(label='Cancel', style=sekai_py.ButtonStyle.grey)
+    async def cancel(self, interaction: sekai_py.Interaction, button: sekai_py.ui.Button):
         await interaction.response.send_message('Cancelling', ephemeral=True)
         self.value = False
         self.stop()

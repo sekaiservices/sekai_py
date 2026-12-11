@@ -1,4 +1,4 @@
-.. currentmodule:: discord
+.. currentmodule:: sekai_py
 
 API Reference
 ===============
@@ -13,9 +13,9 @@ Bots
 Bot
 ~~~~
 
-.. attributetable:: discord.ext.commands.Bot
+.. attributetable:: sekai_py.ext.commands.Bot
 
-.. autoclass:: discord.ext.commands.Bot
+.. autoclass:: sekai_py.ext.commands.Bot
     :members:
     :inherited-members:
     :exclude-members: after_invoke, before_invoke, check, check_once, command, event, group, hybrid_command, hybrid_group, listen
@@ -53,27 +53,27 @@ Bot
 AutoShardedBot
 ~~~~~~~~~~~~~~~~
 
-.. attributetable:: discord.ext.commands.AutoShardedBot
+.. attributetable:: sekai_py.ext.commands.AutoShardedBot
 
-.. autoclass:: discord.ext.commands.AutoShardedBot
+.. autoclass:: sekai_py.ext.commands.AutoShardedBot
     :members:
 
 Prefix Helpers
 ----------------
 
-.. autofunction:: discord.ext.commands.when_mentioned
+.. autofunction:: sekai_py.ext.commands.when_mentioned
 
-.. autofunction:: discord.ext.commands.when_mentioned_or
+.. autofunction:: sekai_py.ext.commands.when_mentioned_or
 
 .. _ext_commands_api_events:
 
 Event Reference
 -----------------
 
-These events function similar to :ref:`the regular events <discord-api-events>`, except they
+These events function similar to :ref:`the regular events <sekai_py-api-events>`, except they
 are custom to the command extension module.
 
-.. function:: discord.ext.commands.on_command_error(ctx, error)
+.. function:: sekai_py.ext.commands.on_command_error(ctx, error)
 
     An error handler that is called when an error is raised
     inside a command either through user input error, check
@@ -86,7 +86,7 @@ are custom to the command extension module.
     :param error: The error that was raised.
     :type error: :class:`.CommandError` derived
 
-.. function:: discord.ext.commands.on_command(ctx)
+.. function:: sekai_py.ext.commands.on_command(ctx)
 
     An event that is called when a command is found and is about to be invoked.
 
@@ -96,7 +96,7 @@ are custom to the command extension module.
     :param ctx: The invocation context.
     :type ctx: :class:`.Context`
 
-.. function:: discord.ext.commands.on_command_completion(ctx)
+.. function:: sekai_py.ext.commands.on_command_completion(ctx)
 
     An event that is called when a command has completed its invocation.
 
@@ -114,25 +114,25 @@ Commands
 Decorators
 ~~~~~~~~~~~~
 
-.. autofunction:: discord.ext.commands.command
+.. autofunction:: sekai_py.ext.commands.command
     :decorator:
 
-.. autofunction:: discord.ext.commands.group
+.. autofunction:: sekai_py.ext.commands.group
     :decorator:
 
-.. autofunction:: discord.ext.commands.hybrid_command
+.. autofunction:: sekai_py.ext.commands.hybrid_command
     :decorator:
 
-.. autofunction:: discord.ext.commands.hybrid_group
+.. autofunction:: sekai_py.ext.commands.hybrid_group
     :decorator:
 
 
 Command
 ~~~~~~~~~
 
-.. attributetable:: discord.ext.commands.Command
+.. attributetable:: sekai_py.ext.commands.Command
 
-.. autoclass:: discord.ext.commands.Command
+.. autoclass:: sekai_py.ext.commands.Command
     :members:
     :special-members: __call__
     :exclude-members: after_invoke, before_invoke, error
@@ -149,9 +149,9 @@ Command
 Group
 ~~~~~~
 
-.. attributetable:: discord.ext.commands.Group
+.. attributetable:: sekai_py.ext.commands.Group
 
-.. autoclass:: discord.ext.commands.Group
+.. autoclass:: sekai_py.ext.commands.Group
     :members:
     :inherited-members:
     :exclude-members: after_invoke, before_invoke, command, error, group
@@ -174,9 +174,9 @@ Group
 GroupMixin
 ~~~~~~~~~~~
 
-.. attributetable:: discord.ext.commands.GroupMixin
+.. attributetable:: sekai_py.ext.commands.GroupMixin
 
-.. autoclass:: discord.ext.commands.GroupMixin
+.. autoclass:: sekai_py.ext.commands.GroupMixin
     :members:
     :exclude-members: command, group
 
@@ -189,9 +189,9 @@ GroupMixin
 HybridCommand
 ~~~~~~~~~~~~~~
 
-.. attributetable:: discord.ext.commands.HybridCommand
+.. attributetable:: sekai_py.ext.commands.HybridCommand
 
-.. autoclass:: discord.ext.commands.HybridCommand
+.. autoclass:: sekai_py.ext.commands.HybridCommand
     :members:
     :special-members: __call__
     :exclude-members: after_invoke, autocomplete, before_invoke, error
@@ -211,9 +211,9 @@ HybridCommand
 HybridGroup
 ~~~~~~~~~~~~
 
-.. attributetable:: discord.ext.commands.HybridGroup
+.. attributetable:: sekai_py.ext.commands.HybridGroup
 
-.. autoclass:: discord.ext.commands.HybridGroup
+.. autoclass:: sekai_py.ext.commands.HybridGroup
     :members:
     :inherited-members:
     :exclude-members: after_invoke, autocomplete, before_invoke, command, error, group
@@ -245,26 +245,26 @@ Cogs
 Cog
 ~~~~
 
-.. attributetable:: discord.ext.commands.Cog
+.. attributetable:: sekai_py.ext.commands.Cog
 
-.. autoclass:: discord.ext.commands.Cog
+.. autoclass:: sekai_py.ext.commands.Cog
     :members:
 
 GroupCog
 ~~~~~~~~~
 
-.. attributetable:: discord.ext.commands.GroupCog
+.. attributetable:: sekai_py.ext.commands.GroupCog
 
-.. autoclass:: discord.ext.commands.GroupCog
+.. autoclass:: sekai_py.ext.commands.GroupCog
     :members: interaction_check
 
 
 CogMeta
 ~~~~~~~~
 
-.. attributetable:: discord.ext.commands.CogMeta
+.. attributetable:: sekai_py.ext.commands.CogMeta
 
-.. autoclass:: discord.ext.commands.CogMeta
+.. autoclass:: sekai_py.ext.commands.CogMeta
     :members:
 
 .. _ext_commands_help_command:
@@ -275,42 +275,42 @@ Help Commands
 HelpCommand
 ~~~~~~~~~~~~
 
-.. attributetable:: discord.ext.commands.HelpCommand
+.. attributetable:: sekai_py.ext.commands.HelpCommand
 
-.. autoclass:: discord.ext.commands.HelpCommand
+.. autoclass:: sekai_py.ext.commands.HelpCommand
     :members:
 
 DefaultHelpCommand
 ~~~~~~~~~~~~~~~~~~~
 
-.. attributetable:: discord.ext.commands.DefaultHelpCommand
+.. attributetable:: sekai_py.ext.commands.DefaultHelpCommand
 
-.. autoclass:: discord.ext.commands.DefaultHelpCommand
+.. autoclass:: sekai_py.ext.commands.DefaultHelpCommand
     :members:
     :exclude-members: send_bot_help, send_cog_help, send_group_help, send_command_help, prepare_help_command
 
 MinimalHelpCommand
 ~~~~~~~~~~~~~~~~~~~
 
-.. attributetable:: discord.ext.commands.MinimalHelpCommand
+.. attributetable:: sekai_py.ext.commands.MinimalHelpCommand
 
-.. autoclass:: discord.ext.commands.MinimalHelpCommand
+.. autoclass:: sekai_py.ext.commands.MinimalHelpCommand
     :members:
     :exclude-members: send_bot_help, send_cog_help, send_group_help, send_command_help, prepare_help_command
 
 Paginator
 ~~~~~~~~~~
 
-.. attributetable:: discord.ext.commands.Paginator
+.. attributetable:: sekai_py.ext.commands.Paginator
 
-.. autoclass:: discord.ext.commands.Paginator
+.. autoclass:: sekai_py.ext.commands.Paginator
     :members:
 
 Enums
 ------
 
 .. class:: BucketType
-    :module: discord.ext.commands
+    :module: sekai_py.ext.commands
 
     Specifies a type of bucket for, e.g. a cooldown.
 
@@ -344,61 +344,61 @@ Enums
 Checks
 -------
 
-.. autofunction:: discord.ext.commands.check(predicate)
+.. autofunction:: sekai_py.ext.commands.check(predicate)
     :decorator:
 
-.. autofunction:: discord.ext.commands.check_any(*checks)
+.. autofunction:: sekai_py.ext.commands.check_any(*checks)
     :decorator:
 
-.. autofunction:: discord.ext.commands.has_role(item)
+.. autofunction:: sekai_py.ext.commands.has_role(item)
     :decorator:
 
-.. autofunction:: discord.ext.commands.has_permissions(**perms)
+.. autofunction:: sekai_py.ext.commands.has_permissions(**perms)
     :decorator:
 
-.. autofunction:: discord.ext.commands.has_guild_permissions(**perms)
+.. autofunction:: sekai_py.ext.commands.has_guild_permissions(**perms)
     :decorator:
 
-.. autofunction:: discord.ext.commands.has_any_role(*items)
+.. autofunction:: sekai_py.ext.commands.has_any_role(*items)
     :decorator:
 
-.. autofunction:: discord.ext.commands.bot_has_role(item)
+.. autofunction:: sekai_py.ext.commands.bot_has_role(item)
     :decorator:
 
-.. autofunction:: discord.ext.commands.bot_has_permissions(**perms)
+.. autofunction:: sekai_py.ext.commands.bot_has_permissions(**perms)
     :decorator:
 
-.. autofunction:: discord.ext.commands.bot_has_guild_permissions(**perms)
+.. autofunction:: sekai_py.ext.commands.bot_has_guild_permissions(**perms)
     :decorator:
 
-.. autofunction:: discord.ext.commands.bot_has_any_role(*items)
+.. autofunction:: sekai_py.ext.commands.bot_has_any_role(*items)
     :decorator:
 
-.. autofunction:: discord.ext.commands.cooldown(rate, per, type=discord.ext.commands.BucketType.default)
+.. autofunction:: sekai_py.ext.commands.cooldown(rate, per, type=sekai_py.ext.commands.BucketType.default)
     :decorator:
 
-.. autofunction:: discord.ext.commands.dynamic_cooldown(cooldown, type)
+.. autofunction:: sekai_py.ext.commands.dynamic_cooldown(cooldown, type)
     :decorator:
 
-.. autofunction:: discord.ext.commands.max_concurrency(number, per=discord.ext.commands.BucketType.default, *, wait=False)
+.. autofunction:: sekai_py.ext.commands.max_concurrency(number, per=sekai_py.ext.commands.BucketType.default, *, wait=False)
     :decorator:
 
-.. autofunction:: discord.ext.commands.before_invoke(coro)
+.. autofunction:: sekai_py.ext.commands.before_invoke(coro)
     :decorator:
 
-.. autofunction:: discord.ext.commands.after_invoke(coro)
+.. autofunction:: sekai_py.ext.commands.after_invoke(coro)
     :decorator:
 
-.. autofunction:: discord.ext.commands.guild_only(,)
+.. autofunction:: sekai_py.ext.commands.guild_only(,)
     :decorator:
 
-.. autofunction:: discord.ext.commands.dm_only(,)
+.. autofunction:: sekai_py.ext.commands.dm_only(,)
     :decorator:
 
-.. autofunction:: discord.ext.commands.is_owner(,)
+.. autofunction:: sekai_py.ext.commands.is_owner(,)
     :decorator:
 
-.. autofunction:: discord.ext.commands.is_nsfw(,)
+.. autofunction:: sekai_py.ext.commands.is_nsfw(,)
     :decorator:
 
 .. _ext_commands_api_context:
@@ -406,14 +406,14 @@ Checks
 Context
 --------
 
-.. attributetable:: discord.ext.commands.Context
+.. attributetable:: sekai_py.ext.commands.Context
 
-.. autoclass:: discord.ext.commands.Context
+.. autoclass:: sekai_py.ext.commands.Context
     :members:
     :inherited-members:
     :exclude-members: typing
 
-    .. automethod:: discord.ext.commands.Context.typing
+    .. automethod:: sekai_py.ext.commands.Context.typing
         :async-with:
 
 .. _ext_commands_api_converters:
@@ -421,184 +421,184 @@ Context
 Converters
 ------------
 
-.. attributetable:: discord.ext.commands.Converter
+.. attributetable:: sekai_py.ext.commands.Converter
 
-.. autoclass:: discord.ext.commands.Converter
+.. autoclass:: sekai_py.ext.commands.Converter
     :members:
 
-.. attributetable:: discord.ext.commands.ObjectConverter
+.. attributetable:: sekai_py.ext.commands.ObjectConverter
 
-.. autoclass:: discord.ext.commands.ObjectConverter
+.. autoclass:: sekai_py.ext.commands.ObjectConverter
     :members:
 
-.. attributetable:: discord.ext.commands.MemberConverter
+.. attributetable:: sekai_py.ext.commands.MemberConverter
 
-.. autoclass:: discord.ext.commands.MemberConverter
+.. autoclass:: sekai_py.ext.commands.MemberConverter
     :members:
 
-.. attributetable:: discord.ext.commands.UserConverter
+.. attributetable:: sekai_py.ext.commands.UserConverter
 
-.. autoclass:: discord.ext.commands.UserConverter
+.. autoclass:: sekai_py.ext.commands.UserConverter
     :members:
 
-.. attributetable:: discord.ext.commands.MessageConverter
+.. attributetable:: sekai_py.ext.commands.MessageConverter
 
-.. autoclass:: discord.ext.commands.MessageConverter
+.. autoclass:: sekai_py.ext.commands.MessageConverter
     :members:
 
-.. attributetable:: discord.ext.commands.PartialMessageConverter
+.. attributetable:: sekai_py.ext.commands.PartialMessageConverter
 
-.. autoclass:: discord.ext.commands.PartialMessageConverter
+.. autoclass:: sekai_py.ext.commands.PartialMessageConverter
     :members:
 
-.. attributetable:: discord.ext.commands.GuildChannelConverter
+.. attributetable:: sekai_py.ext.commands.GuildChannelConverter
 
-.. autoclass:: discord.ext.commands.GuildChannelConverter
+.. autoclass:: sekai_py.ext.commands.GuildChannelConverter
     :members:
 
-.. attributetable:: discord.ext.commands.TextChannelConverter
+.. attributetable:: sekai_py.ext.commands.TextChannelConverter
 
-.. autoclass:: discord.ext.commands.TextChannelConverter
+.. autoclass:: sekai_py.ext.commands.TextChannelConverter
     :members:
 
-.. attributetable:: discord.ext.commands.VoiceChannelConverter
+.. attributetable:: sekai_py.ext.commands.VoiceChannelConverter
 
-.. autoclass:: discord.ext.commands.VoiceChannelConverter
+.. autoclass:: sekai_py.ext.commands.VoiceChannelConverter
     :members:
 
-.. attributetable:: discord.ext.commands.StageChannelConverter
+.. attributetable:: sekai_py.ext.commands.StageChannelConverter
 
-.. autoclass:: discord.ext.commands.StageChannelConverter
+.. autoclass:: sekai_py.ext.commands.StageChannelConverter
     :members:
 
-.. attributetable:: discord.ext.commands.CategoryChannelConverter
+.. attributetable:: sekai_py.ext.commands.CategoryChannelConverter
 
-.. autoclass:: discord.ext.commands.CategoryChannelConverter
+.. autoclass:: sekai_py.ext.commands.CategoryChannelConverter
     :members:
 
-.. attributetable:: discord.ext.commands.ForumChannelConverter
+.. attributetable:: sekai_py.ext.commands.ForumChannelConverter
 
-.. autoclass:: discord.ext.commands.ForumChannelConverter
+.. autoclass:: sekai_py.ext.commands.ForumChannelConverter
     :members:
 
-.. attributetable:: discord.ext.commands.InviteConverter
+.. attributetable:: sekai_py.ext.commands.InviteConverter
 
-.. autoclass:: discord.ext.commands.InviteConverter
+.. autoclass:: sekai_py.ext.commands.InviteConverter
     :members:
 
-.. attributetable:: discord.ext.commands.GuildConverter
+.. attributetable:: sekai_py.ext.commands.GuildConverter
 
-.. autoclass:: discord.ext.commands.GuildConverter
+.. autoclass:: sekai_py.ext.commands.GuildConverter
     :members:
 
-.. attributetable:: discord.ext.commands.RoleConverter
+.. attributetable:: sekai_py.ext.commands.RoleConverter
 
-.. autoclass:: discord.ext.commands.RoleConverter
+.. autoclass:: sekai_py.ext.commands.RoleConverter
     :members:
 
-.. attributetable:: discord.ext.commands.GameConverter
+.. attributetable:: sekai_py.ext.commands.GameConverter
 
-.. autoclass:: discord.ext.commands.GameConverter
+.. autoclass:: sekai_py.ext.commands.GameConverter
     :members:
 
-.. attributetable:: discord.ext.commands.ColourConverter
+.. attributetable:: sekai_py.ext.commands.ColourConverter
 
-.. autoclass:: discord.ext.commands.ColourConverter
+.. autoclass:: sekai_py.ext.commands.ColourConverter
     :members:
 
-.. attributetable:: discord.ext.commands.EmojiConverter
+.. attributetable:: sekai_py.ext.commands.EmojiConverter
 
-.. autoclass:: discord.ext.commands.EmojiConverter
+.. autoclass:: sekai_py.ext.commands.EmojiConverter
     :members:
 
-.. attributetable:: discord.ext.commands.PartialEmojiConverter
+.. attributetable:: sekai_py.ext.commands.PartialEmojiConverter
 
-.. autoclass:: discord.ext.commands.PartialEmojiConverter
+.. autoclass:: sekai_py.ext.commands.PartialEmojiConverter
     :members:
 
-.. attributetable:: discord.ext.commands.ThreadConverter
+.. attributetable:: sekai_py.ext.commands.ThreadConverter
 
-.. autoclass:: discord.ext.commands.ThreadConverter
+.. autoclass:: sekai_py.ext.commands.ThreadConverter
     :members:
 
-.. attributetable:: discord.ext.commands.GuildStickerConverter
+.. attributetable:: sekai_py.ext.commands.GuildStickerConverter
 
-.. autoclass:: discord.ext.commands.GuildStickerConverter
+.. autoclass:: sekai_py.ext.commands.GuildStickerConverter
     :members:
 
-.. attributetable:: discord.ext.commands.ScheduledEventConverter
+.. attributetable:: sekai_py.ext.commands.ScheduledEventConverter
 
-.. autoclass:: discord.ext.commands.ScheduledEventConverter
+.. autoclass:: sekai_py.ext.commands.ScheduledEventConverter
     :members:
 
-.. attributetable:: discord.ext.commands.SoundboardSoundConverter
+.. attributetable:: sekai_py.ext.commands.SoundboardSoundConverter
 
-.. autoclass:: discord.ext.commands.SoundboardSoundConverter
+.. autoclass:: sekai_py.ext.commands.SoundboardSoundConverter
     :members:
 
-.. attributetable:: discord.ext.commands.Timestamp
+.. attributetable:: sekai_py.ext.commands.Timestamp
 
-.. autoclass:: discord.ext.commands.Timestamp
+.. autoclass:: sekai_py.ext.commands.Timestamp
     :members:
 
-.. attributetable:: discord.ext.commands.clean_content
+.. attributetable:: sekai_py.ext.commands.clean_content
 
-.. autoclass:: discord.ext.commands.clean_content
+.. autoclass:: sekai_py.ext.commands.clean_content
     :members:
 
-.. attributetable:: discord.ext.commands.Greedy
+.. attributetable:: sekai_py.ext.commands.Greedy
 
-.. autoclass:: discord.ext.commands.Greedy()
+.. autoclass:: sekai_py.ext.commands.Greedy()
 
-.. attributetable:: discord.ext.commands.Range
+.. attributetable:: sekai_py.ext.commands.Range
 
-.. autoclass:: discord.ext.commands.Range()
+.. autoclass:: sekai_py.ext.commands.Range()
 
-.. autofunction:: discord.ext.commands.run_converters
+.. autofunction:: sekai_py.ext.commands.run_converters
 
 Flag Converter
 ~~~~~~~~~~~~~~~
 
-.. attributetable:: discord.ext.commands.FlagConverter
+.. attributetable:: sekai_py.ext.commands.FlagConverter
 
-.. autoclass:: discord.ext.commands.FlagConverter
+.. autoclass:: sekai_py.ext.commands.FlagConverter
     :members:
 
-.. attributetable:: discord.ext.commands.Flag
+.. attributetable:: sekai_py.ext.commands.Flag
 
-.. autoclass:: discord.ext.commands.Flag()
+.. autoclass:: sekai_py.ext.commands.Flag()
     :members:
 
-.. autofunction:: discord.ext.commands.flag
+.. autofunction:: sekai_py.ext.commands.flag
 
 
 Defaults
 --------
 
-.. attributetable:: discord.ext.commands.Parameter
+.. attributetable:: sekai_py.ext.commands.Parameter
 
-.. autoclass:: discord.ext.commands.Parameter()
+.. autoclass:: sekai_py.ext.commands.Parameter()
     :members:
 
-.. autofunction:: discord.ext.commands.parameter
+.. autofunction:: sekai_py.ext.commands.parameter
 
-.. autofunction:: discord.ext.commands.param
+.. autofunction:: sekai_py.ext.commands.param
 
-.. data:: discord.ext.commands.Author
+.. data:: sekai_py.ext.commands.Author
 
     A default :class:`Parameter` which returns the :attr:`~.Context.author` for this context.
 
     .. versionadded:: 2.0
 
-.. data:: discord.ext.commands.CurrentChannel
+.. data:: sekai_py.ext.commands.CurrentChannel
 
     A default :class:`Parameter` which returns the :attr:`~.Context.channel` for this context.
 
     .. versionadded:: 2.0
 
-.. data:: discord.ext.commands.CurrentGuild
+.. data:: sekai_py.ext.commands.CurrentGuild
 
-    A default :class:`Parameter` which returns the :attr:`~.Context.guild` for this context. This will never be ``None``. If the command is called in a DM context then :exc:`~discord.ext.commands.NoPrivateMessage` is raised to the error handlers.
+    A default :class:`Parameter` which returns the :attr:`~.Context.guild` for this context. This will never be ``None``. If the command is called in a DM context then :exc:`~sekai_py.ext.commands.NoPrivateMessage` is raised to the error handlers.
 
     .. versionadded:: 2.0
 
@@ -607,184 +607,184 @@ Defaults
 Exceptions
 -----------
 
-.. autoexception:: discord.ext.commands.CommandError
+.. autoexception:: sekai_py.ext.commands.CommandError
     :members:
 
-.. autoexception:: discord.ext.commands.ConversionError
+.. autoexception:: sekai_py.ext.commands.ConversionError
     :members:
 
-.. autoexception:: discord.ext.commands.MissingRequiredArgument
+.. autoexception:: sekai_py.ext.commands.MissingRequiredArgument
     :members:
 
-.. autoexception:: discord.ext.commands.MissingRequiredAttachment
+.. autoexception:: sekai_py.ext.commands.MissingRequiredAttachment
     :members:
 
-.. autoexception:: discord.ext.commands.ArgumentParsingError
+.. autoexception:: sekai_py.ext.commands.ArgumentParsingError
     :members:
 
-.. autoexception:: discord.ext.commands.UnexpectedQuoteError
+.. autoexception:: sekai_py.ext.commands.UnexpectedQuoteError
     :members:
 
-.. autoexception:: discord.ext.commands.InvalidEndOfQuotedStringError
+.. autoexception:: sekai_py.ext.commands.InvalidEndOfQuotedStringError
     :members:
 
-.. autoexception:: discord.ext.commands.ExpectedClosingQuoteError
+.. autoexception:: sekai_py.ext.commands.ExpectedClosingQuoteError
     :members:
 
-.. autoexception:: discord.ext.commands.BadArgument
+.. autoexception:: sekai_py.ext.commands.BadArgument
     :members:
 
-.. autoexception:: discord.ext.commands.BadUnionArgument
+.. autoexception:: sekai_py.ext.commands.BadUnionArgument
     :members:
 
-.. autoexception:: discord.ext.commands.BadLiteralArgument
+.. autoexception:: sekai_py.ext.commands.BadLiteralArgument
     :members:
 
-.. autoexception:: discord.ext.commands.PrivateMessageOnly
+.. autoexception:: sekai_py.ext.commands.PrivateMessageOnly
     :members:
 
-.. autoexception:: discord.ext.commands.NoPrivateMessage
+.. autoexception:: sekai_py.ext.commands.NoPrivateMessage
     :members:
 
-.. autoexception:: discord.ext.commands.CheckFailure
+.. autoexception:: sekai_py.ext.commands.CheckFailure
     :members:
 
-.. autoexception:: discord.ext.commands.CheckAnyFailure
+.. autoexception:: sekai_py.ext.commands.CheckAnyFailure
     :members:
 
-.. autoexception:: discord.ext.commands.CommandNotFound
+.. autoexception:: sekai_py.ext.commands.CommandNotFound
     :members:
 
-.. autoexception:: discord.ext.commands.DisabledCommand
+.. autoexception:: sekai_py.ext.commands.DisabledCommand
     :members:
 
-.. autoexception:: discord.ext.commands.CommandInvokeError
+.. autoexception:: sekai_py.ext.commands.CommandInvokeError
     :members:
 
-.. autoexception:: discord.ext.commands.TooManyArguments
+.. autoexception:: sekai_py.ext.commands.TooManyArguments
     :members:
 
-.. autoexception:: discord.ext.commands.UserInputError
+.. autoexception:: sekai_py.ext.commands.UserInputError
     :members:
 
-.. autoexception:: discord.ext.commands.CommandOnCooldown
+.. autoexception:: sekai_py.ext.commands.CommandOnCooldown
     :members:
 
-.. autoexception:: discord.ext.commands.MaxConcurrencyReached
+.. autoexception:: sekai_py.ext.commands.MaxConcurrencyReached
     :members:
 
-.. autoexception:: discord.ext.commands.NotOwner
+.. autoexception:: sekai_py.ext.commands.NotOwner
     :members:
 
-.. autoexception:: discord.ext.commands.MessageNotFound
+.. autoexception:: sekai_py.ext.commands.MessageNotFound
     :members:
 
-.. autoexception:: discord.ext.commands.MemberNotFound
+.. autoexception:: sekai_py.ext.commands.MemberNotFound
     :members:
 
-.. autoexception:: discord.ext.commands.GuildNotFound
+.. autoexception:: sekai_py.ext.commands.GuildNotFound
     :members:
 
-.. autoexception:: discord.ext.commands.UserNotFound
+.. autoexception:: sekai_py.ext.commands.UserNotFound
     :members:
 
-.. autoexception:: discord.ext.commands.ChannelNotFound
+.. autoexception:: sekai_py.ext.commands.ChannelNotFound
     :members:
 
-.. autoexception:: discord.ext.commands.ChannelNotReadable
+.. autoexception:: sekai_py.ext.commands.ChannelNotReadable
     :members:
 
-.. autoexception:: discord.ext.commands.ThreadNotFound
+.. autoexception:: sekai_py.ext.commands.ThreadNotFound
     :members:
 
-.. autoexception:: discord.ext.commands.BadColourArgument
+.. autoexception:: sekai_py.ext.commands.BadColourArgument
     :members:
 
-.. autoexception:: discord.ext.commands.RoleNotFound
+.. autoexception:: sekai_py.ext.commands.RoleNotFound
     :members:
 
-.. autoexception:: discord.ext.commands.BadInviteArgument
+.. autoexception:: sekai_py.ext.commands.BadInviteArgument
     :members:
 
-.. autoexception:: discord.ext.commands.EmojiNotFound
+.. autoexception:: sekai_py.ext.commands.EmojiNotFound
     :members:
 
-.. autoexception:: discord.ext.commands.PartialEmojiConversionFailure
+.. autoexception:: sekai_py.ext.commands.PartialEmojiConversionFailure
     :members:
 
-.. autoexception:: discord.ext.commands.GuildStickerNotFound
+.. autoexception:: sekai_py.ext.commands.GuildStickerNotFound
     :members:
 
-.. autoexception:: discord.ext.commands.ScheduledEventNotFound
+.. autoexception:: sekai_py.ext.commands.ScheduledEventNotFound
     :members:
 
-.. autoexception:: discord.ext.commands.SoundboardSoundNotFound
+.. autoexception:: sekai_py.ext.commands.SoundboardSoundNotFound
     :members:
 
-.. autoexception:: discord.ext.commands.BadBoolArgument
+.. autoexception:: sekai_py.ext.commands.BadBoolArgument
     :members:
 
-.. autoexception:: discord.ext.commands.RangeError
+.. autoexception:: sekai_py.ext.commands.RangeError
     :members:
 
-.. autoexception:: discord.ext.commands.MissingPermissions
+.. autoexception:: sekai_py.ext.commands.MissingPermissions
     :members:
 
-.. autoexception:: discord.ext.commands.BotMissingPermissions
+.. autoexception:: sekai_py.ext.commands.BotMissingPermissions
     :members:
 
-.. autoexception:: discord.ext.commands.MissingRole
+.. autoexception:: sekai_py.ext.commands.MissingRole
     :members:
 
-.. autoexception:: discord.ext.commands.BotMissingRole
+.. autoexception:: sekai_py.ext.commands.BotMissingRole
     :members:
 
-.. autoexception:: discord.ext.commands.MissingAnyRole
+.. autoexception:: sekai_py.ext.commands.MissingAnyRole
     :members:
 
-.. autoexception:: discord.ext.commands.BotMissingAnyRole
+.. autoexception:: sekai_py.ext.commands.BotMissingAnyRole
     :members:
 
-.. autoexception:: discord.ext.commands.NSFWChannelRequired
+.. autoexception:: sekai_py.ext.commands.NSFWChannelRequired
     :members:
 
-.. autoexception:: discord.ext.commands.FlagError
+.. autoexception:: sekai_py.ext.commands.FlagError
     :members:
 
-.. autoexception:: discord.ext.commands.BadFlagArgument
+.. autoexception:: sekai_py.ext.commands.BadFlagArgument
     :members:
 
-.. autoexception:: discord.ext.commands.MissingFlagArgument
+.. autoexception:: sekai_py.ext.commands.MissingFlagArgument
     :members:
 
-.. autoexception:: discord.ext.commands.TooManyFlags
+.. autoexception:: sekai_py.ext.commands.TooManyFlags
     :members:
 
-.. autoexception:: discord.ext.commands.MissingRequiredFlag
+.. autoexception:: sekai_py.ext.commands.MissingRequiredFlag
     :members:
 
-.. autoexception:: discord.ext.commands.ExtensionError
+.. autoexception:: sekai_py.ext.commands.ExtensionError
     :members:
 
-.. autoexception:: discord.ext.commands.ExtensionAlreadyLoaded
+.. autoexception:: sekai_py.ext.commands.ExtensionAlreadyLoaded
     :members:
 
-.. autoexception:: discord.ext.commands.ExtensionNotLoaded
+.. autoexception:: sekai_py.ext.commands.ExtensionNotLoaded
     :members:
 
-.. autoexception:: discord.ext.commands.NoEntryPointError
+.. autoexception:: sekai_py.ext.commands.NoEntryPointError
     :members:
 
-.. autoexception:: discord.ext.commands.ExtensionFailed
+.. autoexception:: sekai_py.ext.commands.ExtensionFailed
     :members:
 
-.. autoexception:: discord.ext.commands.ExtensionNotFound
+.. autoexception:: sekai_py.ext.commands.ExtensionNotFound
     :members:
 
-.. autoexception:: discord.ext.commands.CommandRegistrationError
+.. autoexception:: sekai_py.ext.commands.CommandRegistrationError
     :members:
 
-.. autoexception:: discord.ext.commands.HybridCommandError
+.. autoexception:: sekai_py.ext.commands.HybridCommandError
     :members:
 
 

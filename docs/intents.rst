@@ -1,6 +1,6 @@
 :orphan:
 
-.. currentmodule:: discord
+.. currentmodule:: sekai_py
 .. versionadded:: 1.5
 .. _intents_primer:
 
@@ -14,22 +14,22 @@ These intents are passed to the constructor of :class:`Client` or its subclasses
 What intents are needed?
 --------------------------
 
-The intents that are necessary for your bot can only be dictated by yourself. Each attribute in the :class:`Intents` class documents what :ref:`events <discord-api-events>` it corresponds to and what kind of cache it enables.
+The intents that are necessary for your bot can only be dictated by yourself. Each attribute in the :class:`Intents` class documents what :ref:`events <sekai_py-api-events>` it corresponds to and what kind of cache it enables.
 
 For example, if you want a bot that functions without spammy events like presences or typing then we could do the following:
 
 .. code-block:: python3
    :emphasize-lines: 7,9,10
 
-    import discord
-    intents = discord.Intents.default()
+    import sekai_py
+    intents = sekai_py.Intents.default()
     intents.typing = False
     intents.presences = False
 
     # Somewhere else:
-    # client = discord.Client(intents=intents)
+    # client = sekai_py.Client(intents=intents)
     # or
-    # from discord.ext import commands
+    # from sekai_py.ext import commands
     # bot = commands.Bot(command_prefix='!', intents=intents)
 
 Note that this doesn't enable :attr:`Intents.members` since it's a privileged intent.
@@ -39,15 +39,15 @@ Another example showing a bot that only deals with messages and guild informatio
 .. code-block:: python3
    :emphasize-lines: 7,9,10
 
-    import discord
-    intents = discord.Intents(messages=True, guilds=True)
+    import sekai_py
+    intents = sekai_py.Intents(messages=True, guilds=True)
     # If you also want reaction events enable the following:
     # intents.reactions = True
 
     # Somewhere else:
-    # client = discord.Client(intents=intents)
+    # client = sekai_py.Client(intents=intents)
     # or
-    # from discord.ext import commands
+    # from sekai_py.ext import commands
     # bot = commands.Bot(command_prefix='!', intents=intents)
 
 .. _privileged_intents:
@@ -172,14 +172,14 @@ For example:
 .. code-block:: python3
    :emphasize-lines: 3,6,8,9
 
-    import discord
-    intents = discord.Intents.default()
+    import sekai_py
+    intents = sekai_py.Intents.default()
     intents.members = True
 
     # Somewhere else:
-    # client = discord.Client(intents=intents)
+    # client = sekai_py.Client(intents=intents)
     # or
-    # from discord.ext import commands
+    # from sekai_py.ext import commands
     # bot = commands.Bot(command_prefix='!', intents=intents)
 
 Why does ``on_ready`` take so long to fire?
