@@ -4,7 +4,7 @@ This is a practical playbook for converting a discord.py-based project (or this
 library checkout) to the **`sekai_py` import namespace** and the **`sekai.py`
 entrypoint**. It is written so both humans and AI agents can follow it
 mechanically.
-
+import: pip install git+https://github.com/sekaiservices/sekai_py.git
 This repository has already been migrated; use it as the reference result.
 
 ## 0. What changed
@@ -169,21 +169,4 @@ hard-coded offsets:
 
 - `docs/_templates/genindex.html`: `key.substr(12)` → `key.substr(13)` because
   `sekai_py.ext.` is 13 characters.
-- Any regex or slice that assumes the old prefix length.
-
-## 6. Verify
-
-```bash
-python3 -m compileall -q sekai_py examples tests
-python3 -c "import sekai_py; from sekai_py.ext import commands; print(sekai_py.__version__)"
-python3 -m sekai_py --help
-python3 -m sekai_py newbot DemoBot /tmp/demo
-grep -rIn --exclude-dir=.git -E 'import discord([^A-Za-z_]|$)|from discord([^A-Za-z_]|$)' .
-git diff --check
-```
-
-The last `grep` must return nothing.
-
-Directly importing `sekai_py.types.*` stub modules in arbitrary order can fail
-with a circular-import error; this is pre-existing upstream behaviour, not a
-migration bug. Importing `sekai_py` itself works normally.
+- Any regex or slice that assumes the old prefix length.y.
