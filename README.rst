@@ -1,3 +1,3 @@
-# sekai.py
+# sekai.py
 ---
-this is a discord.py fork that all
+This is a discord.py fork — that's all.
